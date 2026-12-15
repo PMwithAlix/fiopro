@@ -38,7 +38,7 @@ function globalSearch(q){searchTerm=q;if(!q){setView('overview');return}const fo
 $('#primary-nav').addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b)setView(b.dataset.view)});
 $('#theme-toggle').onclick=()=>{const light=!document.documentElement.classList.contains('theme-light');document.documentElement.classList.toggle('theme-light',light);document.documentElement.classList.toggle('theme-dark',!light);localStorage.setItem('fiopro-atlas-theme',light?'light':'dark')};
 const sidebar=$('#sidebar'),menuToggle=$('#menu-toggle');
-const setMenuOpen=open=>{sidebar.classList.toggle('open',open);document.body.classList.toggle('nav-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'بستن منو':'باز کردن منو')};
+const setMenuOpen=open=>{sidebar.classList.toggle('open',open);document.body.classList.toggle('nav-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'بستن منو':'باز کردن منو');$('#mobile-more')?.setAttribute('aria-expanded',String(open))};
 menuToggle.setAttribute('aria-controls','sidebar');menuToggle.setAttribute('aria-expanded','false');
 menuToggle.onclick=()=>setMenuOpen(!sidebar.classList.contains('open'));
 $('.mobile-tab[data-mobile-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.mobileView)));
