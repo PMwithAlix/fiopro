@@ -3714,8 +3714,19 @@
       "problem": "مسیرهای عمومی و پنل در router یکجا تعریف شده‌اند و چندین مرز احراز هویت/سازمان وجود دارد.",
       "solution": "تفکیک navigation map و نشانگر context در breadcrumb",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "AUTH-001",
+        "AUTH-002",
+        "ORG-001",
+        "ORG-002",
+        "ORG-003",
+        "ME-001"
+      ],
+      "affectedJourneys": [
+        "JRN-001",
+        "JRN-004",
+        "JRN-005"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
@@ -3734,8 +3745,15 @@
       "problem": "کد رفتارهای stale slot و payment_method_unavailable را مدیریت می‌کند؛ کیفیت پیام و وضوح علت از کد به تنهایی قابل ارزیابی نیست.",
       "solution": "ارائه علت کوتاه و اقدام بازیابی مشخص در همان context",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "PUB-012",
+        "ME-004",
+        "OPS-006",
+        "OPS-007"
+      ],
+      "affectedJourneys": [
+        "JRN-002"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
@@ -3754,8 +3772,12 @@
       "problem": "فرم Apply شامل فیلدهای متعدد، رشته‌ها، شهر و موقعیت مکانی است؛ ترتیب و پیشرفت واقعی باید در مرورگر ارزیابی شود.",
       "solution": "نمایش گروه‌بندی و پیشرفت مرحله‌ای در صورت تأیید طول فرم",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "ORG-002"
+      ],
+      "affectedJourneys": [
+        "JRN-004"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
@@ -3774,8 +3796,15 @@
       "problem": "UI وضعیت‌هایی مانند receipt submitted و pending review را نمایش می‌دهد؛ فهم کاربران واقعی سنجیده نشده است.",
       "solution": "تفکیک واضح «رسید دریافت شد» از «پرداخت تأیید شد»",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "PUB-012",
+        "ME-004",
+        "OPS-007"
+      ],
+      "affectedJourneys": [
+        "JRN-002",
+        "JRN-003"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
@@ -3794,8 +3823,13 @@
       "problem": "دعوت به شماره مشخص متصل است و کد UI مسیر ورود با شماره دیگر را ارائه می‌کند.",
       "solution": "نمایش شماره مقصد و راهنمای تغییر حساب پیش از شروع ورود",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "AUTH-002",
+        "ORG-001"
+      ],
+      "affectedJourneys": [
+        "JRN-005"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
@@ -3814,8 +3848,12 @@
       "problem": "در کد رزرو نقش‌های radio برای تاریخ/روش پرداخت دیده می‌شود؛ بررسی کامل keyboard و screen reader انجام نشده است.",
       "solution": "ممیزی keyboard، focus، name/role/value و اعلان خطا",
       "expectedOutcome": "To be validated",
-      "affectedPages": [],
-      "affectedJourneys": [],
+      "affectedPages": [
+        "PUB-012"
+      ],
+      "affectedJourneys": [
+        "JRN-002"
+      ],
       "priority": "Unscored",
       "impact": null,
       "confidence": null,
