@@ -4,7 +4,7 @@
 
 **Implementation:** feature-branch files prepared  
 **Static review:** performed  
-**Browser runtime QA:** not performed in this environment  
+**Browser runtime QA:** not performed in this environment (mobile changes are statically reviewed only)  
 **Production deployment:** not performed
 
 ## Checks completed
@@ -29,7 +29,7 @@
 - [ ] Search/filter interactions retain focus and expected state.
 - [ ] Journey diagram mouse and keyboard interaction.
 - [ ] Light/dark theme contrast and persistence.
-- [ ] Mobile/tablet layout and overflow.
+- [x] Mobile CSS rules added for compact headers, drawer navigation, touch targets, stacked layouts and horizontal data/flow scrolling (static review only).\n- [x] Persistent five-item mobile primary navigation added: Overview, Structure, Journeys, Screens and More.\n- [x] Active section and More drawer accessibility state synchronized in JavaScript.\n- [ ] Mobile/tablet visual runtime QA at 320px, 375px, 390px, 768px and landscape.\n- [ ] Mobile drawer open/close, outside-tap and Escape behavior in browser.
 - [ ] RTL mixed Persian/English alignment.
 - [ ] Workshop localStorage write/read and JSON export.
 - [ ] GitHub Pages deployment and deep-link fallback.

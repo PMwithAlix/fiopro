@@ -17,7 +17,7 @@ Do not open the page as a `file://` URL: the application loads structured data w
 ## Structure
 
 - `index.html` — application shell
-- `assets/css/atlas.css` — RTL responsive design system
+- `assets/css/atlas.css` — RTL responsive design system, including persistent mobile primary navigation, drawer navigation and compact-screen layouts
 - `assets/js/atlas.js` — navigation, search, journey explorer, filters and workshop interactions
 - `data/atlas.json` — route inventory, journeys, UX hypotheses, backlog and source index
 - `SOURCE_COVERAGE.md` — source inventory coverage and limitations
