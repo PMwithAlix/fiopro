@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="نقشه قابلیت‌ها، نقش‌ها، مسیرهای کاربری و ارزیابی UX محصول فیوپرو بر اساس کد فرانت‌اند ریپو">
+<title>نقشه محصول و UX فیوپرو</title>
+<style>
+@font-face{font-family:Vazirmatn;src:url('../../site/assets/vazirmatn-arabic-wght-normal-Cafbb7Zc.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0b0e14;--panel:#121824;--panel2:#182231;--line:#263347;--text:#e8eef8;--muted:#9baac0;--blue:#6c9cff;--cyan:#64d4d0;--amber:#f4bd68;--red:#f18a8a;--green:#77d6a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:radial-gradient(ellipse at 85% -15%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.85}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.shell{display:grid;grid-template-columns:285px minmax(0,1fr);min-height:100vh}.side{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 18px;border-left:1px solid var(--line);background:#0e141eeb;backdrop-filter:blur(16px)}.brand{font-weight:900;font-size:19px;display:flex;align-items:center;gap:10px}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#62c8ee,#547bf6);display:grid;place-items:center;color:#07101e;font-weight:900}.side p{color:var(--muted);font-size:12px;margin:6px 0 18px}.nav a{display:flex;padding:8px 11px;margin:3px 0;border-radius:9px;color:#b8c5d8;font-size:13px}.nav a:hover,.nav a.active{background:#1b2b42;color:#fff;text-decoration:none}.nav small{display:block;color:#70839f;margin:18px 10px 5px;font-size:10px;letter-spacing:.04em}
+main{min-width:0;padding:30px clamp(18px,4vw,58px) 80px;max-width:1500px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800}.hero h1{font-size:clamp(25px,4vw,42px);line-height:1.4;margin:8px 0}.hero .sub{color:var(--muted);max-width:850px;margin:0}.meta{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.pill{font-size:11px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:#b9c9df;background:#111b29}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.tools input,.tools select{background:#121c2a;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 13px;font:inherit;font-size:13px}.tools input{min-width:240px;flex:1}.btn{cursor:pointer;background:#1a2a40;border:1px solid #304967;color:var(--text);padding:8px 13px;border-radius:9px;font:inherit;font-size:12px}.btn:hover{border-color:var(--blue)}
+section{margin:42px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}.section-head h2{font-size:23px;margin:0}.section-head p{margin:2px 0 0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#151f2d,#101722);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}.card h3{margin:0 0 8px;font-size:15px}.card p,.card li{color:#b4c1d3;font-size:12px}.card ul{margin:7px 0;padding-right:18px}.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}
+.stat{font-size:26px;font-weight:900;color:#fff}.muted{color:var(--muted)}.tag{display:inline-block;font-size:10px;border-radius:6px;padding:2px 7px;margin:2px;background:#1d3046;color:#a9c8ff}.tag.good{background:#16372e;color:var(--green)}.tag.warn{background:#3a2e1b;color:var(--amber)}.tag.risk{background:#3b2227;color:var(--red)}
+.map{display:flex;flex-direction:column;align-items:center;gap:14px}.rootnode{background:linear-gradient(135deg,#244a77,#235e70);padding:13px 28px;border-radius:13px;font-weight:900;border:1px solid #5083bb}.branches{display:grid;grid-template-columns:repeat(5,minmax(120px,1fr));gap:10px;width:100%}.branch{background:#151f2d;border:1px solid #30425a;border-radius:12px;padding:12px;text-align:center}.branch b{display:block;color:#dce9ff;font-size:13px}.branch span{display:block;color:#9daec4;font-size:11px;margin-top:5px}.tree-detail{margin-top:8px;text-align:right}.tree-detail summary{cursor:pointer;color:var(--blue);font-size:11px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:700px;font-size:12px}th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line)}th{background:#192638;color:#dce8f8;position:sticky;top:0}td{color:#b9c7d9}tr:last-child td{border-bottom:0}.yes{color:var(--green);font-weight:800}.partial{color:var(--amber);font-weight:800}.unknown{color:#8e9db1}
+.flow{display:flex;align-items:stretch;gap:8px;overflow:auto;padding:8px 2px 16px}.step{min-width:145px;max-width:190px;background:#172334;border:1px solid #30445e;border-radius:11px;padding:12px;font-size:12px}.step b{display:block;color:#e3efff}.arrow{align-self:center;color:#6689bd;font-size:20px}.step small{display:block;color:var(--muted);margin-top:5px}
+.callout{border-right:3px solid var(--amber);background:#211e18;padding:13px 16px;border-radius:9px;color:#d7c7a8;font-size:12px}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.source-list a{display:block;padding:9px 11px;border:1px solid var(--line);border-radius:9px;font-size:11px;overflow-wrap:anywhere}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;background:#111a26}summary{cursor:pointer;font-size:12px;font-weight:700}details p{font-size:12px;color:#aebdd0;margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding-top:18px;color:#8292a8;font-size:11px}
+@media(max-width:900px){.shell{grid-template-columns:1fr}.side{position:relative;height:auto;border-left:0;border-bottom:1px solid var(--line)}.nav{display:flex;flex-wrap:wrap}.nav small{width:100%}.nav a{padding:5px 8px}.span4{grid-column:span 6}.branches{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){main{padding:20px 14px 50px}.span4,.span6,.span8{grid-column:span 12}.source-list{grid-template-columns:1fr}.branches{grid-template-columns:1fr 1fr}.hero h1{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+<div class="brand"><span class="mark">F</span> فیوپرو <span class="muted" style="font-size:10px">UX MAP</span></div>
+<p>مستند کشف محصول · مبتنی بر فرانت‌اند</p>
+<nav class="nav" id="nav">
+<small>شناخت محصول</small>
+<a href="#overview">نمای کلی</a><a href="#mindmap">نقشه قابلیت‌ها</a><a href="#ia">معماری اطلاعات</a>
+<small>کاربران و جریان‌ها</small>
+<a href="#roles">نقش‌ها و دسترسی</a><a href="#journeys">مسیرهای کاربری</a>
+<small>ارزیابی تجربه</small>
+<a href="#ux">بازبینی UX/UI</a><a href="#gaps">شکاف‌ها و ریسک‌ها</a><a href="#evidence">شواهد و منابع</a>
+</nav>
+</aside>
+<main>
+<header class="hero" id="overview">
+<div class="top"><span class="eyebrow">PRODUCT DISCOVERY / UX & SERVICE DESIGN</span><span class="pill">نسخه تحلیل: ۱۵ دسامبر ۲۰۲۶</span></div>
+<h1>نقشه قابلیت‌ها و تجربه کاربری فیوپرو</h1>
+<p class="sub">نمای قابل جست‌وجو از قابلیت‌های محصول، معماری اطلاعات، نقش‌های قابل مشاهده در کد، مسیرهای اصلی کاربر و ارزیابی UX/UI. این سند از bundleهای buildشده فرانت‌اند و فایل‌های همراه ریپو استخراج شده است؛ بنابراین معادل ممیزی کامل بک‌اند، سیاست‌های اجرایی API یا مشاهده زنده همه صفحات نیست.</p>
+<div class="meta"><span class="pill">Repository: PMwithAlix/fiopro</span><span class="pill">Branch baseline: main</span><span class="pill">Evidence: static source inspection</span><span class="pill">Language: فارسی · RTL</span></div>
+<div class="tools"><input id="search" type="search" placeholder="جست‌وجو در قابلیت‌ها، نقش‌ها، سفرها و یافته‌ها…"><select id="filter"><option value="all">همه دسته‌ها</option><option value="public">تجربه عمومی</option><option value="panel">پنل مدیریت</option><option value="access">دسترسی و نقش</option><option value="ux">UX و شکاف</option></select><button class="btn" onclick="expandAll(true)">بازکردن جزئیات</button><button class="btn" onclick="expandAll(false)">بستن جزئیات</button></div>
+<div class="grid">
+<div class="card span4"><div class="muted">سطح‌های محصول قابل مشاهده</div><div class="stat">۲</div><p>تجربه عمومی بازیکن و پنل سازمانی/مدیریتی</p></div>
+<div class="card span4"><div class="muted">نقش‌های تعریف‌شده در کلاینت</div><div class="stat">۷</div><p>مالک، مدیر، مالی، پذیرش، مربی، داور و برگزارکننده</p></div>
+<div class="card span4"><div class="muted">گروه‌های ناوبری پنل</div><div class="stat">۶</div><p>روزمره، افراد، مسابقات، CRM، مالی و راه‌اندازی</p></div>
+</div>
+</header>
+
+<section id="mindmap" data-category="public panel">
+<div class="section-head"><div><h2>۱. نقشه ذهنی قابلیت‌ها</h2><p>قابلیت‌های قابل ردیابی در bundleهای فرانت‌اند؛ برای مشاهده جزئیات هر شاخه باز کنید.</p></div></div>
+<div class="map">
+<div class="rootnode">FIOPRO · پلتفرم تنیس و پدل</div>
+<div class="branches">
+<div class="branch"><b>تجربه عمومی</b><span>کشف و تعامل بازیکن</span><details class="tree-detail"><summary>جزئیات</summary><p>خانه و مسابقه‌های ویژه، فهرست مسابقات، رویدادها، اخبار، باشگاه‌ها/مکان‌ها، مربی‌ها، نتایج، رده‌بندی، مسابقات زنده، تقویم و دستیار هوشمند.</p></details></div>
+<div class="branch"><b>ثبت‌نام و حساب</b><span>ورود تا پیگیری ثبت‌نام</span><details class="tree-detail"><summary>جزئیات</summary><p>ورود با شماره موبایل و OTP، پروفایل، علایق/موارد ذخیره‌شده، ثبت‌نام مسابقه، لیست انتظار، پرداخت، ارسال رسید، لغو ثبت‌نام و تقویم شخصی.</p></details></div>
+<div class="branch"><b>پنل سازمانی</b><span>عملیات مجموعه ورزشی</span><details class="tree-detail"><summary>جزئیات</summary><p>داشبورد، تقویم، رزرو تکی و تکرارشونده، کلاس و درس، ورزشکاران، مربیان، اعضای تیم، مسابقات، امتیازدهی بازی، قوانین، CRM، وظایف و پیام گروهی.</p></details></div>
+<div class="branch"><b>مالی و کنترل</b><span>گردش مالی و ممیزی</span><details class="tree-detail"><summary>جزئیات</summary><p>دفتر مالی و گزارش، اصلاح دستی دفتر، حساب‌های پرداخت، رسیدها، گزارش‌های بازه‌ای، کارمزد و بازپرداخت، سهمیه پیامک و لاگ ممیزی.</p></details></div>
+<div class="branch"><b>راه‌اندازی و پیکربندی</b><span>آماده‌سازی سازمان</span><details class="tree-detail"><summary>جزئیات</summary><p>زمین‌ها، تعرفه‌ها، ساعت کاری، تنظیمات سازمان و مسابقات، اعلان‌ها، پروفایل مجموعه و درخواست ثبت باشگاه/مربی.</p></details></div>
+</div>
+</div>
+<div class="grid" style="margin-top:14px">
+<div class="card span6" data-category="public"><h3>بازارگاه و محتوای ورزشی</h3><ul><li>مسابقات تنیس و پدل، فیلتر و جست‌وجو، جزئیات، برنامه، جدول/نتایج، قوانین و پرسش‌های متداول.</li><li>باشگاه‌ها و مربیان با جست‌وجو، فیلتر رشته/شهر و موقعیت مکانی.</li><li>اخبار، رویدادها، نتایج اخیر، رده‌بندی و محتوای زنده.</li></ul></div>
+<div class="card span6" data-category="panel"><h3>مدیریت عملیات باشگاه</h3><ul><li>رزروها با وضعیت، بازه تاریخ، زمین، مربی و هدف رزرو.</li><li>مدیریت اعضا و دعوت پیامکی با نقش و عنوان؛ انقضای دعوت ۷ روز.</li><li>مدیریت ورزشکار، مربی، کلاس، درس و حضور.</li></ul></div>
+<div class="card span6" data-category="panel"><h3>چرخه مسابقه</h3><ul><li>ایجاد/مدیریت مسابقه، وضعیت انتشار و ثبت‌نام.</li><li>ثبت‌نام‌ها، رسیدها، لیست انتظار و پیگیری در Pipeline.</li><li>برنامه مسابقه، قرعه، ثبت نتیجه و نمایش زنده.</li></ul></div>
+<div class="card span6" data-category="panel"><h3>مدیریت مالی</h3><ul><li>دفتر مالی و گزارش بازه‌ای.</li><li>ثبت تعدیل افزایش/کاهش همراه مبلغ و توضیح.</li><li>خروجی CSV و XLSX برای دفتر مالی در کد کلاینت دیده می‌شود.</li></ul></div>
+</div>
+</section>
+
+<section id="ia" data-category="public panel">
+<div class="section-head"><div><h2>۲. معماری اطلاعات (IA)</h2><p>تفکیک سطح عمومی و پنل، مطابق ماژول‌ها و گروه‌های منوی استخراج‌شده.</p></div></div>
+<div class="grid">
+<div class="card span6"><h3>فضای عمومی / بازیکن</h3><div class="tag">بدون نیاز قطعی به ورود برای مرور محتوا</div><ul><li>خانه</li><li>مسابقه‌ها ← فهرست ← جزئیات (اطلاعات، برنامه، جدول/نتایج، قوانین، FAQ)</li><li>رویدادها و اخبار</li><li>باشگاه‌ها / مکان‌ها و مربیان</li><li>نتایج، زنده، مسابقه بعدی و رده‌بندی</li><li>دستیار هوشمند</li><li>ورود ← ثبت‌نام‌های من / رزروهای من / پروفایل / تقویم</li></ul></div>
+<div class="card span6"><h3>فضای سازمانی / پنل</h3><ul><li><b>روزمره:</b> داشبورد، تقویم، رزروها، رزرو تکرارشونده، درس‌ها</li><li><b>افراد:</b> ورزشکاران، مربیان، اعضای تیم</li><li><b>مسابقات:</b> مسابقات، بازی‌ها، قوانین، اطلاعیه‌ها</li><li><b>CRM:</b> قیف پیگیری، وظایف، پیام گروهی</li><li><b>مالی:</b> دفتر و گزارش، حساب‌های پرداخت، ممیزی</li><li><b>راه‌اندازی:</b> زمین‌ها، تعرفه، ساعت کاری، تنظیمات، اعلان‌ها</li></ul><p class="muted">هر آیتم منو با مجوز متناظر gate می‌شود؛ بعضی مسیرها در کد به‌عنوان unavailable/به‌زودی تعریف شده‌اند.</p></div>
+</div>
+</section>
+
+<section id="roles" data-category="access panel">
+<div class="section-head"><div><h2>۳. نقش‌ها و ماتریس دسترسی</h2><p>نقش‌ها از enum کلاینت استخراج شده‌اند؛ مجوز واقعی هر کاربر از API در my_permissions دریافت می‌شود.</p></div></div>
+<div class="grid">
+<div class="card span4"><h3>نقش‌های کدشده</h3><ul><li>مالک (owner)</li><li>مدیر (manager)</li><li>مالی (finance)</li><li>پذیرش (front_desk)</li><li>مربی (coach)</li><li>داور (referee)</li><li>برگزارکننده (organizer)</li></ul></div>
+<div class="card span8"><h3>قواعد صریح قابل اثبات</h3><ul><li>مالک می‌تواند همه نقش‌ها را برای دعوت انتخاب کند؛ مدیر نمی‌تواند مالک جدید بسازد.</li><li>مالک دارای تمام اختیارات؛ مدیر می‌تواند نقش اعضای غیرمالک را تغییر دهد.</li><li>انتقال مالکیت، مالک جدید را مالک می‌کند و نقش مالک قبلی به «مدیر» تغییر می‌کند.</li><li>تغییر نقش آخرین مالک ممنوع است تا ابتدا مالکیت منتقل شود.</li><li>در بخش اعضا، شماره موبایل‌ها پوشیده نمایش داده می‌شوند؛ حذف عضو دسترسی پنل را فوراً قطع می‌کند و سابقه اقدامات می‌ماند.</li></ul></div>
+</div>
+<h3 style="font-size:15px;margin-top:22px">ماتریس دسترسی در سطح ماژول</h3>
+<div class="callout">محدودیت شواهد: کد فرانت‌اند فهرست نام نقش‌ها و gateهای ماژول را نشان می‌دهد، اما نگاشت کامل هر نقش به permissionهای ریز را از پاسخ runtime/API در این بررسی در اختیار نداریم. بنابراین علامت «نامشخص» به معنی عدم دسترسی نیست؛ از نسبت‌دادن مجوز بر اساس حدس خودداری شده است.</div>
+<div class="table-wrap" style="margin-top:12px"><table><thead><tr><th>ماژول / مجوز نمونه</th><th>مالک</th><th>مدیر</th><th>مالی</th><th>پذیرش</th><th>مربی</th><th>داور</th><th>برگزارکننده</th></tr></thead><tbody>
+<tr><td>داشبورد · dashboard.view</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>رزروها · bookings.view</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>مربیان · coaches.view</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>اعضای تیم · members.view</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>مسابقات · tournaments.view/manage</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>امتیازدهی بازی · matches.score</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>دفتر مالی · ledger.view</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+<tr><td>تنظیمات سازمان · org.update</td><td class="yes">همه مجوزها</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td><td class="unknown">API تعیین می‌کند</td></tr>
+</tbody></table></div>
+<p class="muted" style="font-size:11px">قواعد scope: مقادیر permission شامل all / own / assigned است. در منوی پنل، دسترسی athletes و lessons با scope=own به برچسب‌های «مال خودم» تبدیل می‌شود. برای سایر مجوزها نیز scope از API خوانده می‌شود.</p>
+</section>
+
+<section id="journeys" data-category="public panel">
+<div class="section-head"><div><h2>۴. مسیرهای کاربری (User Journeys)</h2><p>مسیرهای زیر بر اساس کامپوننت‌ها، endpointهای کلاینت و متن‌های رابط بازسازی شده‌اند؛ نقاط وابسته به پاسخ سرور مشخص شده‌اند.</p></div></div>
+<div class="card"><h3>بازیکن · کشف مسابقه تا ثبت‌نام</h3><div class="flow"><div class="step"><b>خانه / مسابقه‌ها</b><small>کشف مسابقه و فیلتر تنیس/پدل</small></div><span class="arrow">←</span><div class="step"><b>جزئیات مسابقه</b><small>اطلاعات، زمان، محل، قوانین و جدول</small></div><span class="arrow">←</span><div class="step"><b>ورود / OTP</b><small>شماره موبایل و کد ۵ رقمی</small></div><span class="arrow">←</span><div class="step"><b>اطلاعات شرکت‌کننده</b><small>نام و اطلاعات هم‌تیمی در صورت نیاز</small></div><span class="arrow">←</span><div class="step"><b>پرداخت و رسید</b><small>کارت‌به‌کارت، بارگذاری رسید و وضعیت بررسی</small></div><span class="arrow">←</span><div class="step"><b>پیگیری</b><small>ثبت‌نام‌های من، وضعیت و کارت ورود</small></div></div></div>
+<div class="card"><h3>بازیکن · رزرو زمین</h3><div class="flow"><div class="step"><b>کشف باشگاه</b><small>فیلتر شهر، رشته و نزدیک من</small></div><span class="arrow">←</span><div class="step"><b>صفحه باشگاه</b><small>اطلاعات مجموعه و گزینه رزرو</small></div><span class="arrow">←</span><div class="step"><b>انتخاب زمان و زمین</b><small>فرم رزرو در ماژول BookCourt</small></div><span class="arrow">←</span><div class="step"><b>ورود و تکمیل</b><small>رزرو کاربر و وضعیت نهایی از API</small></div><span class="arrow">←</span><div class="step"><b>رزروهای من</b><small>مشاهده جزئیات و سوابق</small></div></div><p class="muted">جزئیات قوانین پرداخت/تأیید رزرو باید از backend یا تست عملی تأیید شود.</p></div>
+<div class="card"><h3>مدیر مجموعه · آماده‌سازی و بهره‌برداری</h3><div class="flow"><div class="step"><b>ورود به پنل</b><small>انتخاب سازمان</small></div><span class="arrow">←</span><div class="step"><b>پیکربندی پایه</b><small>زمین، ساعت کاری، تعرفه و حساب پرداخت</small></div><span class="arrow">←</span><div class="step"><b>دعوت تیم</b><small>انتخاب نقش و ارسال دعوت پیامکی</small></div><span class="arrow">←</span><div class="step"><b>عملیات روزانه</b><small>تقویم، رزرو، کلاس و ورزشکار</small></div><span class="arrow">←</span><div class="step"><b>پایش و پیگیری</b><small>داشبورد، رسیدها، CRM و وظایف</small></div><span class="arrow">←</span><div class="step"><b>کنترل مالی</b><small>دفتر، گزارش، تعدیل و ممیزی</small></div></div></div>
+<div class="card"><h3>مربی · مدیریت فعالیت حرفه‌ای</h3><div class="flow"><div class="step"><b>دعوت به مجموعه</b><small>عضو با نقش مربی</small></div><span class="arrow">←</span><div class="step"><b>پروفایل مربی</b><small>معرفی، رشته‌ها، زبان‌ها، مدارک و نرخ‌ها</small></div><span class="arrow">←</span><div class="step"><b>ساعت حضور</b><small>بازه‌های هفتگی بدون هم‌پوشانی</small></div><span class="arrow">←</span><div class="step"><b>درس‌ها و ورزشکاران</b><small>نمایش داده مطابق مجوز و scope</small></div></div></div>
+</section>
+
+<section id="ux" data-category="ux">
+<div class="section-head"><div><h2>۵. بازبینی UX/UI</h2><p>یافته‌ها از الگوهای قابل مشاهده در کد؛ بدون ادعای تست کاربر یا بررسی تصویری runtime.</p></div></div>
+<div class="grid">
+<div class="card span6"><h3><span class="tag good">نقطه قوت</span> ساختار و راه‌یابی پنل</h3><ul><li>گروه‌بندی ناوبری به حوزه‌های عملیاتی قابل فهم.</li><li>منوی پویا بر اساس permission و وضعیت active مسیر.</li><li>پشتیبانی از سازمان‌های متعدد و تعویض context سازمان.</li><li>ناوبری RTL و منوی موبایل در shell پنل.</li></ul></div>
+<div class="card span6"><h3><span class="tag good">نقطه قوت</span> بازخورد و کنترل فرم</h3><ul><li>وضعیت‌های loading، error، empty و retry در صفحات مختلف.</li><li>اعتبارسنجی فرم، نمایش خطای فیلدی و پیام موفقیت.</li><li>فیلترهای ترکیبی و صفحه‌بندی در فهرست رزرو/مسابقات.</li><li>در نظر گرفتن scope «مال خودم» برای برخی داده‌ها.</li></ul></div>
+<div class="card span6"><h3><span class="tag warn">نیازمند اعتبارسنجی</span> پیچیدگی دامنه</h3><ul><li>تراکم بالای قابلیت‌ها می‌تواند برای نقش‌های محدودکننده منو را شلوغ کند؛ اولویت‌بندی task-based و آزمون‌یابی پیشنهاد می‌شود.</li><li>اصطلاحات CRM، دفتر مالی، Pipeline و وضعیت‌های رسید باید با زبان کاربران نهایی سنجیده شود.</li><li>مسیرهای عمومی و سازمانی مرزهای متفاوت دارند؛ ورود به پنل باید از تجربه عمومی به‌وضوح قابل تشخیص باشد.</li></ul></div>
+<div class="card span6"><h3><span class="tag warn">نیازمند اعتبارسنجی</span> اعتماد در پرداخت و ثبت‌نام</h3><ul><li>چرخه کارت‌به‌کارت/رسید/تأیید دستی نیازمند توضیح شفاف زمان بررسی و اقدام بعدی است.</li><li>وضعیت‌های شروع‌شده، تأیید شماره، انتظار پرداخت، رسید ارسال‌شده، تأیید/رد، لیست انتظار و لغو باید در UI قابل فهم و متمایز باشند.</li><li>لغو، رد رسید و بازپرداخت باید اثر و برگشت‌پذیری را قبل از تأیید نشان دهند.</li></ul></div>
+<div class="card span6"><h3><span class="tag">الگوی مثبت</span> ایمنی عملیات</h3><ul><li>محدودیت تغییر نقش آخرین مالک.</li><li>تأیید انتقال مالکیت با واردکردن نام سازمان.</li><li>حذف دسترسی عضو همراه با حفظ سابقه اقدامات.</li><li>محدودیت فایل رسید به تصویر/PDF و سقف حجم در تجربه ثبت‌نام عمومی.</li></ul></div>
+<div class="card span6"><h3><span class="tag risk">ریسک استقرار</span> وابستگی به backend</h3><ul><li>کلاینت درخواست‌ها را به /api/v1 می‌فرستد؛ تجربه کامل بدون API سازگار قابل تحقق نیست.</li><li>سند README_LOCAL می‌گوید ابزار محلی OTP را mock می‌کند اما سایر APIها به fiopro.ir پراکسی می‌شوند.</li><li>GitHub Pages میزبان استاتیک است و جایگزین اجرای Python proxy یا backend نیست.</li></ul></div>
+</div>
+</section>
+
+<section id="gaps" data-category="ux access">
+<div class="section-head"><div><h2>۶. شکاف‌ها، ریسک‌ها و کارهای بعدی</h2><p>تفکیک کمبود شواهد از نقص قطعی محصول.</p></div></div>
+<div class="table-wrap"><table><thead><tr><th>موضوع</th><th>وضعیت شواهد</th><th>اثر احتمالی</th><th>گام اعتبارسنجی</th></tr></thead><tbody>
+<tr><td>ماتریس نقش × permission</td><td><span class="tag warn">ناقص در فرانت‌اند ایستا</span></td><td>احتمال برداشت نادرست از دسترسی‌ها</td><td>دریافت نمونه پاسخ my_permissions برای هر نقش آزمایشی و تست API</td></tr>
+<tr><td>سفر کامل رزرو و پرداخت</td><td><span class="tag warn">نیازمند runtime</span></td><td>نامشخص بودن نقاط شکست و زمان انتظار</td><td>اجرای E2E با حساب بازیکن و ثبت رویدادهای هر مرحله</td></tr>
+<tr><td>دستیار هوشمند</td><td><span class="tag">endpoint کلاینت موجود</span></td><td>کیفیت پاسخ و محدوده قابلیت نامشخص</td><td>بررسی سیاست پاسخ، منابع، محدودیت‌ها و feedback در backend</td></tr>
+<tr><td>اعلان‌ها و پیامک</td><td><span class="tag">UI و سهمیه قابل مشاهده</span></td><td>ابهام در تحویل، خطا و هزینه پیام</td><td>تست ارسال واقعی، خطای provider، opt-in و گزارش تحویل</td></tr>
+<tr><td>صفحات به‌زودی / unavailable</td><td><span class="tag warn">در منو پشتیبانی شده</span></td><td>کاربر ممکن است قابلیت را با قابلیت فعال اشتباه بگیرد</td><td>فهرست‌برداری runtime از تمام مسیرها و تعیین وضعیت release</td></tr>
+<tr><td>دسترسی‌پذیری و responsive</td><td><span class="tag warn">بازبینی کد، نه تست دستگاه</span></td><td>ریسک استفاده با صفحه‌خوان/موبایل</td><td>تست WCAG، keyboard-only، zoom و عرض‌های واقعی</td></tr>
+<tr><td>میزبانی استاتیک</td><td><span class="tag risk">محدودیت معماری</span></td><td>API، session و عملیات مدیریتی بدون backend کار نمی‌کنند</td><td>استقرار روی هاست دارای reverse proxy و دامنه API؛ تنظیم base path و cookie</td></tr>
+</tbody></table></div>
+<div class="callout" style="margin-top:14px">اولویت پیشنهادی برای تکمیل discovery: (۱) دریافت permission matrix از API، (۲) مشاهده عملی journey ثبت‌نام و رزرو، (۳) ارزیابی موبایل و دسترس‌پذیری، (۴) مصاحبه کوتاه با پذیرش، مربی و مدیر مجموعه برای اعتبارسنجی اصطلاحات و نقاط درد.</div>
+</section>
+
+<section id="evidence">
+<div class="section-head"><div><h2>۷. شواهد و منابع داخل ریپو</h2><p>لینک مستقیم به فایل‌های اصلی که مبنای استخراج این سند بوده‌اند.</p></div></div>
+<div class="source-list">
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/README_LOCAL.md" target="_blank" rel="noopener">README_LOCAL.md · اجرای محلی، OTP و پراکسی API</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/index.html" target="_blank" rel="noopener">site/index.html · متادیتا، PWA، تم و ورودی build</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-C4qwfpk_.js" target="_blank" rel="noopener">index-C4qwfpk_.js · endpointهای API، ترجمه‌ها و route chunks</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-DTPNmLI8.js" target="_blank" rel="noopener">index-DTPNmLI8.js · گروه منو، gateها و scopeهای permission</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-vdpmJUJm.js" target="_blank" rel="noopener">index-vdpmJUJm.js · نقش‌های سازمانی و قواعد مالکیت</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PanelLayout-D5LpTLJT.js" target="_blank" rel="noopener">PanelLayout-D5LpTLJT.js · shell پنل، سازمان فعال و منوی permission-aware</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PanelHomePage-Cdqufm5U.js" target="_blank" rel="noopener">PanelHomePage-Cdqufm5U.js · داشبورد، KPIها و گزارش بازه‌ای</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MembersPage-BEYmHFJK.js" target="_blank" rel="noopener">MembersPage-BEYmHFJK.js · دعوت، تغییر نقش، حذف و انتقال مالکیت</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BookingsPage-C1o3wpnu.js" target="_blank" rel="noopener">BookingsPage-C1o3wpnu.js · جست‌وجو و فیلتر رزروها</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/FinancePage-Bu4pZQ26.js" target="_blank" rel="noopener">FinancePage-Bu4pZQ26.js · دفتر مالی، تعدیل و خروجی</a>
+<a href="https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TournamentsPage-lvYBXsVe.js" target="_blank" rel="noopener">TournamentsPage-lvYBXsVe.js · وضعیت‌ها و مدیریت مسابقات</a>
+<a href="https://github.com/PMwithAlix/fiopro/tree/main/site/assets" target="_blank" rel="noopener">site/assets · فهرست bundleهای صفحات و قابلیت‌ها</a>
+</div>
+<div class="card" style="margin-top:14px"><h3>روش و محدودیت تحلیل</h3><p>مبنای استخراج: نام و محتوای chunkهای buildشده، متن‌های فارسی UI، توابع API کلاینت، منوی ماژول‌ها و کنترل‌های دسترسی سمت کلاینت. تحلیل ساختار componentها برای شناسایی فرم‌ها، فیلترها، وضعیت‌ها و عملیات انجام شده است. این سند ادعای مشاهده DOM زنده، اجرای تست با حساب واقعی، بررسی کد backend، بررسی مجوز سمت سرور یا تأیید وضعیت production ندارد. هرجا داده قطعی نبود، صریحاً «نامشخص/نیازمند اعتبارسنجی» درج شده است.</p></div>
+</section>
+<footer>FIOPRO · Product UX Map · Generated from repository source inspection · برای به‌روزرسانی، این سند باید پس از تغییر build و route/permissionها بازبینی شود.</footer>
+</main></div>
+<script>
+const search=document.getElementById('search'),filter=document.getElementById('filter');
+function apply(){const q=search.value.trim().toLowerCase(),f=filter.value;document.querySelectorAll('main section, main [data-category]').forEach(el=>{const cat=(el.dataset.category||'').split(' ');const categoryOk=f==='all'||cat.includes(f);const textOk=!q||el.innerText.toLowerCase().includes(q);el.style.display=categoryOk&&textOk?'':'none'});}
+search.addEventListener('input',apply);filter.addEventListener('change',apply);
+function expandAll(open){document.querySelectorAll('details').forEach(d=>d.open=open)}
+const links=[...document.querySelectorAll('#nav a')];const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('main section, #overview').forEach(s=>observer.observe(s));
+</script>
+</body></html>
