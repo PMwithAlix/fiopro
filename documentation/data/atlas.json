@@ -40,7 +40,11 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-003",
+        "JRN-004",
+        "JRN-005"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -67,7 +71,9 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-001"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -94,7 +100,9 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-005"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -148,7 +156,9 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-004"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -526,7 +536,9 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-002"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -1552,7 +1564,9 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-002"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -1903,7 +1917,11 @@
         "Some state transitions are not recoverable from route declaration alone"
       ],
       "components": [],
-      "journeys": [],
+      "journeys": [
+        "JRN-002",
+        "JRN-003",
+        "JRN-006"
+      ],
       "coverage": "route-confirmed"
     },
     {
@@ -2306,7 +2324,9 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/index-C4qwfpk_.js"
+      ]
     },
     {
       "id": "UX-002",
@@ -2324,7 +2344,10 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/BookCourtPage--5So9a1J.js",
+        "site/assets/BookingPage-BiH8BwH6.js"
+      ]
     },
     {
       "id": "UX-003",
@@ -2342,7 +2365,9 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/ApplyPage-DghZPfgz.js"
+      ]
     },
     {
       "id": "UX-004",
@@ -2360,7 +2385,10 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/index-C4qwfpk_.js",
+        "site/assets/BookingPage-BiH8BwH6.js"
+      ]
     },
     {
       "id": "UX-005",
@@ -2378,7 +2406,9 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/InvitePage-DODHWGr5.js"
+      ]
     },
     {
       "id": "UX-006",
@@ -2396,7 +2426,9 @@
       "rootCause": "Hypothesis only",
       "priorityScore": null,
       "status": "Open",
-      "sourceRefs": []
+      "sourceRefs": [
+        "site/assets/BookCourtPage--5So9a1J.js"
+      ]
     }
   ],
   "sources": [
@@ -3693,7 +3725,8 @@
         "Team validation"
       ],
       "validation": "تست درخت‌یابی و سناریوهای جابه‌جایی",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     },
     {
       "id": "IMP-02",
@@ -3712,7 +3745,8 @@
         "Team validation"
       ],
       "validation": "آزمون سناریوهای slot_taken و unavailable",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     },
     {
       "id": "IMP-03",
@@ -3731,7 +3765,8 @@
         "Team validation"
       ],
       "validation": "تست کاربردپذیری و نرخ تکمیل task در آزمون",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     },
     {
       "id": "IMP-04",
@@ -3750,7 +3785,8 @@
         "Team validation"
       ],
       "validation": "تست درک وضعیت با کاربران",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     },
     {
       "id": "IMP-05",
@@ -3769,7 +3805,8 @@
         "Team validation"
       ],
       "validation": "تست سناریوی دعوت با حساب اشتباه",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     },
     {
       "id": "IMP-06",
@@ -3788,7 +3825,8 @@
         "Team validation"
       ],
       "validation": "تست دستی با صفحه‌خوان و keyboard",
-      "status": "Proposed"
+      "status": "Proposed",
+      "sourceRefs": []
     }
   ],
   "workshop": {
