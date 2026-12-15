@@ -1,0 +1,1 @@
+import{d as c,j as o}from"./react-BBQIA8zw.js";function r(a){const e=c.c(6),{title:t,children:i}=a;let s;e[0]!==t?(s=o.jsx("h2",{className:"m-0 text-base font-bold",children:t}),e[0]=t,e[1]=s):s=e[1];let l;return e[2]!==i||e[3]!==s||e[4]!==t?(l=o.jsxs("section",{"aria-label":t,className:"flex flex-col gap-3",children:[s,i]}),e[2]=i,e[3]=s,e[4]=t,e[5]=l):l=e[5],l}export{r as D};

@@ -1,0 +1,1 @@
+function c(n,l,r){const e=[];let o=!1;for(const[t,u]of Object.entries(n)){const s=u[0];s&&(r.includes(t)?(l(t,{message:s},{shouldFocus:!o}),o=!0):e.push(s))}return e.length?e.join(" "):null}export{c as a};

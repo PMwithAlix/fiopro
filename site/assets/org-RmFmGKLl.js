@@ -1,0 +1,1 @@
+import{a as r}from"./index-C4qwfpk_.js";import{o as s}from"./orgKey-MbXgBwE_.js";const p={detail:o=>r(s(o)),myMembership:o=>r(s(o,"members","me")),courts:o=>r(s(o,"courts")),openingHours:o=>r(s(o,"opening-hours")),pricingRules:o=>r(s(o,"pricing-rules")),paymentAccounts:o=>r(s(o,"payment-accounts"))};export{p as o};

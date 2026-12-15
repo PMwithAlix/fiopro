@@ -1,0 +1,1 @@
+import{t as e}from"./index-C4qwfpk_.js";import{s as t}from"./schemas-Ztin0MO3.js";const s=t().trim().min(1,"شماره موبایل را وارد کنید").regex(/^09\d{9}$/,"شماره موبایل معتبر نیست."),i=5;function a(o){return t().regex(new RegExp(`^\\d{${o}}$`),`کد ${e(o)} رقمی را کامل وارد کنید`)}export{i as O,s as m,a as o};

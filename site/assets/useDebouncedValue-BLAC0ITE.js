@@ -1,0 +1,1 @@
+import{d as m,r as c}from"./react-BBQIA8zw.js";function p(t,r){const e=m.c(4),o=r,[i,u]=c.useState(t);let s,n;return e[0]!==o||e[1]!==t?(s=()=>{const d=window.setTimeout(()=>u(t),o);return()=>window.clearTimeout(d)},n=[t,o],e[0]=o,e[1]=t,e[2]=s,e[3]=n):(s=e[2],n=e[3]),c.useEffect(s,n),i}export{p as u};

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local server logs
+mock_server_out.log
+mock_server_err.log
+
+# Backup
+*.bak
+
+# Sensitive local files
+cj.txt
+csrf.out
+_git_status.txt
+_git_rm.txt

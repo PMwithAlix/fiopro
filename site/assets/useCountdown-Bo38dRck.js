@@ -1,0 +1,1 @@
+import{r as o}from"./react-BBQIA8zw.js";function r(t){const n=window.setInterval(t,1e3);return()=>window.clearInterval(n)}const e=()=>Math.floor(Date.now()/1e3);function c(t){const n=o.useSyncExternalStore(r,e,e);return Math.max(0,Math.ceil(t/1e3)-n)}export{c as u};

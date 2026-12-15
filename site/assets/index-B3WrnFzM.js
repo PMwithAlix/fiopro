@@ -1,0 +1,1 @@
+import{aU as p,k as a}from"./index-C4qwfpk_.js";function n(t){return t instanceof a&&t.code==="step_up_required"}function o(t,i=p){return async(...r)=>{try{return await t(...r)}catch(e){if(!n(e))throw e;return await i(),t(...r)}}}export{o as w};
