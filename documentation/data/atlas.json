@@ -1,0 +1,3826 @@
+{
+  "meta": {
+    "product": "Fiopro",
+    "title": "Fiopro Product Experience Atlas",
+    "generatedAt": "2026-12-16",
+    "repository": "PMwithAlix/fiopro",
+    "branch": "feat/interactive-product-experience-atlas",
+    "baselineCommit": "550f5a330d6a414a7c8a2da397f859c04fdecc3e",
+    "language": "fa",
+    "direction": "rtl",
+    "researchLimitations": [
+      "Repository snapshot contains compiled SPA assets and simulator tools but no dedicated screenshot/research export folder, no UX observation report and no source design files.",
+      "All route names are direct code evidence; page purpose is a conservative interpretation of route/module names and visible labels.",
+      "No browser-based visual sign-off was possible in this build environment; screenshot evidence and pixel-level evaluation remain unverified.",
+      "Backend-driven states, permissions, real availability and payment outcomes require runtime/API verification."
+    ]
+  },
+  "pages": [
+    {
+      "id": "PUB-001",
+      "name": "خانه",
+      "route": "/",
+      "area": "عمومی",
+      "purpose": "صفحه ورودی و معرفی تجربه عمومی",
+      "evidence": [
+        "site/assets/index-C4qwfpk_.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "AUTH-001",
+      "name": "ورود با شماره موبایل",
+      "route": "/login",
+      "area": "احراز هویت",
+      "purpose": "ورود با شماره موبایل و کد یک‌بارمصرف",
+      "evidence": [
+        "site/assets/LoginPage-DniAYY59.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "AUTH-002",
+      "name": "پذیرش دعوت",
+      "route": "/invite/:token",
+      "area": "احراز هویت",
+      "purpose": "نمایش دعوت سازمانی و پذیرش آن",
+      "evidence": [
+        "site/assets/InvitePage-DODHWGr5.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-001",
+      "name": "انتخاب مجموعه",
+      "route": "/panel",
+      "area": "پنل سازمانی",
+      "purpose": "انتخاب سازمانی که کاربر عضو آن است",
+      "evidence": [
+        "site/assets/OrgSwitcherPage-4f16uEtQ.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-002",
+      "name": "ثبت باشگاه یا مربی",
+      "route": "/panel/apply",
+      "area": "راه‌اندازی",
+      "purpose": "ثبت درخواست ایجاد باشگاه یا پروفایل مربی",
+      "evidence": [
+        "site/assets/ApplyPage-DghZPfgz.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-003",
+      "name": "داشبورد مجموعه",
+      "route": "/panel/:orgSlug",
+      "area": "پنل سازمانی",
+      "purpose": "نمای کلی عملیات و شاخص‌های مجموعه",
+      "evidence": [
+        "site/assets/PanelHomePage-Cdqufm5U.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-004",
+      "name": "تنظیمات مجموعه",
+      "route": "/panel/:orgSlug/settings",
+      "area": "تنظیمات",
+      "purpose": "پیکربندی اطلاعات و تنظیمات سازمان",
+      "evidence": [
+        "site/assets/SettingsPage-Cm1_Xsmp.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-005",
+      "name": "اعلان‌های من",
+      "route": "/panel/:orgSlug/settings/notifications",
+      "area": "تنظیمات",
+      "purpose": "مدیریت/مشاهده اعلان‌های کاربر",
+      "evidence": [
+        "site/assets/NotificationsPage-CiLDWXNH.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-006",
+      "name": "گزارش تغییرات",
+      "route": "/panel/:orgSlug/audit",
+      "area": "نظارت",
+      "purpose": "مشاهده رویدادها و تغییرات",
+      "evidence": [
+        "site/assets/AuditPage-D8wPulgY.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-007",
+      "name": "اعضای تیم",
+      "route": "/panel/:orgSlug/members",
+      "area": "افراد",
+      "purpose": "مدیریت اعضا و نقش‌های تیم",
+      "evidence": [
+        "site/assets/MembersPage-BEYmHFJK.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-008",
+      "name": "مربی‌های تیم",
+      "route": "/panel/:orgSlug/coaches",
+      "area": "افراد",
+      "purpose": "فهرست مربیان مجموعه",
+      "evidence": [
+        "site/assets/CoachesPage-PYYLldZj.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ORG-009",
+      "name": "ویرایش مربی",
+      "route": "/panel/:orgSlug/coaches/:memberId",
+      "area": "افراد",
+      "purpose": "جزئیات/ویرایش مربی عضو مجموعه",
+      "evidence": [
+        "site/assets/CoachEditPage-kHJFckq0.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-001",
+      "name": "زمین‌ها",
+      "route": "/panel/:orgSlug/courts",
+      "area": "عملیات",
+      "purpose": "مدیریت زمین‌های مجموعه",
+      "evidence": [
+        "site/assets/CourtsPage-B_NW3uv1.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-002",
+      "name": "بلوک‌های زمین",
+      "route": "/panel/:orgSlug/courts/blocks",
+      "area": "عملیات",
+      "purpose": "مدیریت زمان‌های مسدود یا بلوک‌شده",
+      "evidence": [
+        "site/assets/BlocksPage-Cwo9iCWl.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-003",
+      "name": "ساعت کاری و تعطیلی",
+      "route": "/panel/:orgSlug/hours",
+      "area": "عملیات",
+      "purpose": "تعریف ساعت کاری و روزهای تعطیل",
+      "evidence": [
+        "site/assets/HoursPage-D6XlRmq7.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-004",
+      "name": "تعرفه‌ها",
+      "route": "/panel/:orgSlug/pricing",
+      "area": "عملیات",
+      "purpose": "تعریف تعرفه استفاده از زمین",
+      "evidence": [
+        "site/assets/PricingPage-v_H8R2ph.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-005",
+      "name": "تقویم زمین‌ها",
+      "route": "/panel/:orgSlug/calendar",
+      "area": "عملیات",
+      "purpose": "نمای تقویمی ظرفیت و رزرو زمین‌ها",
+      "evidence": [
+        "site/assets/CalendarPage-5scvEE1b.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-006",
+      "name": "رزروها",
+      "route": "/panel/:orgSlug/bookings",
+      "area": "عملیات",
+      "purpose": "فهرست و پیگیری رزروها",
+      "evidence": [
+        "site/assets/BookingsPage-C1o3wpnu.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-007",
+      "name": "جزئیات رزرو",
+      "route": "/panel/:orgSlug/bookings/:id",
+      "area": "عملیات",
+      "purpose": "جزئیات یک رزرو و اقدامات مرتبط",
+      "evidence": [
+        "site/assets/BookingDetailPage-ATQc8aM-.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "OPS-008",
+      "name": "رزروهای ثابت",
+      "route": "/panel/:orgSlug/recurring",
+      "area": "عملیات",
+      "purpose": "مدیریت رزروهای تکرارشونده",
+      "evidence": [
+        "site/assets/RecurringPage-BLC-HCi0.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-001",
+      "name": "ورزشکاران",
+      "route": "/panel/:orgSlug/athletes",
+      "area": "افراد",
+      "purpose": "فهرست ورزشکاران",
+      "evidence": [
+        "site/assets/AthletesPage-Bjp3rR7J.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-002",
+      "name": "جزئیات ورزشکار",
+      "route": "/panel/:orgSlug/athletes/:id",
+      "area": "افراد",
+      "purpose": "پرونده ورزشکار و اطلاعات تکمیلی",
+      "evidence": [
+        "site/assets/AthleteDetailPage-Dy_mFWqw.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-003",
+      "name": "درس‌ها",
+      "route": "/panel/:orgSlug/lessons",
+      "area": "آموزش",
+      "purpose": "مدیریت درس‌ها و جلسات مربی",
+      "evidence": [
+        "site/assets/LessonsPage-CJ04OLv7.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-004",
+      "name": "بسته‌های آموزشی",
+      "route": "/panel/:orgSlug/lessons/packages",
+      "area": "آموزش",
+      "purpose": "مدیریت بسته‌های درس",
+      "evidence": [
+        "site/assets/PackagesPage-Cy5WrrO-.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-005",
+      "name": "کلاس‌ها",
+      "route": "/panel/:orgSlug/lessons/classes",
+      "area": "آموزش",
+      "purpose": "فهرست کلاس‌ها",
+      "evidence": [
+        "site/assets/ClassesPage-C1-RZgJG.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PEO-006",
+      "name": "جزئیات کلاس",
+      "route": "/panel/:orgSlug/lessons/classes/:classId",
+      "area": "آموزش",
+      "purpose": "جزئیات کلاس و اطلاعات مرتبط",
+      "evidence": [
+        "site/assets/ClassDetailPage-C_hUY_Y9.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-001",
+      "name": "مسابقه‌ها",
+      "route": "/panel/:orgSlug/tournaments",
+      "area": "مسابقات",
+      "purpose": "مدیریت مسابقات مجموعه",
+      "evidence": [
+        "site/assets/TournamentsPage-lvYBXsVe.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-002",
+      "name": "ایجاد مسابقه",
+      "route": "/panel/:orgSlug/tournaments/new",
+      "area": "مسابقات",
+      "purpose": "ایجاد مسابقه جدید",
+      "evidence": [
+        "site/assets/TournamentFormPage-Dh3zKt30.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-003",
+      "name": "ویرایش مسابقه",
+      "route": "/panel/:orgSlug/tournaments/:tid/edit",
+      "area": "مسابقات",
+      "purpose": "ویرایش مشخصات مسابقه",
+      "evidence": [
+        "site/assets/TournamentFormPage-Dh3zKt30.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-004",
+      "name": "جزئیات مسابقه مدیریتی",
+      "route": "/panel/:orgSlug/tournaments/:tid",
+      "area": "مسابقات",
+      "purpose": "جزئیات و مدیریت مسابقه",
+      "evidence": [
+        "site/assets/TournamentDetailPage-DUlzUZzU.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-005",
+      "name": "تب مسابقه",
+      "route": "/panel/:orgSlug/tournaments/:tid/:tab",
+      "area": "مسابقات",
+      "purpose": "زیرنمای جزئیات مسابقه؛ تب دقیق وابسته به داده",
+      "evidence": [
+        "site/assets/TournamentDetailPage-DUlzUZzU.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-006",
+      "name": "بازی‌های امروز من",
+      "route": "/panel/:orgSlug/matches",
+      "area": "مسابقات",
+      "purpose": "فهرست بازی‌های امروز",
+      "evidence": [
+        "site/assets/MatchesPage-Uuy5Ug3b.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "EVT-007",
+      "name": "ثبت امتیاز بازی",
+      "route": "/panel/:orgSlug/matches/:matchId/score",
+      "area": "مسابقات",
+      "purpose": "ثبت یا اصلاح امتیاز بازی",
+      "evidence": [
+        "site/assets/ScorePadPage-DHQYPbFm.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "CRM-001",
+      "name": "تابلوی پیگیری",
+      "route": "/panel/:orgSlug/crm",
+      "area": "ارتباط با ورزشکاران",
+      "purpose": "پیگیری سرنخ‌ها و وضعیت‌های CRM",
+      "evidence": [
+        "site/assets/PipelinePage-BbOEEQ0X.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "CRM-002",
+      "name": "کارها",
+      "route": "/panel/:orgSlug/crm/tasks",
+      "area": "ارتباط با ورزشکاران",
+      "purpose": "مدیریت کارهای پیگیری",
+      "evidence": [
+        "site/assets/TasksPage-BSBEpTCy.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "CRM-003",
+      "name": "پیام گروهی",
+      "route": "/panel/:orgSlug/crm/bulk",
+      "area": "ارتباط با ورزشکاران",
+      "purpose": "ارسال پیام گروهی",
+      "evidence": [
+        "site/assets/BulkPage-Dtofz3o_.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "COM-001",
+      "name": "اطلاعیه‌ها",
+      "route": "/panel/:orgSlug/announcements",
+      "area": "ارتباطات",
+      "purpose": "فهرست اطلاعیه‌ها",
+      "evidence": [
+        "site/assets/AnnouncementsPage-Bi9K0lnI.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "COM-002",
+      "name": "ایجاد اطلاعیه",
+      "route": "/panel/:orgSlug/announcements/new",
+      "area": "ارتباطات",
+      "purpose": "ایجاد اطلاعیه",
+      "evidence": [
+        "site/assets/AnnouncementEditorPage-BiOGeglJ.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "COM-003",
+      "name": "جزئیات اطلاعیه",
+      "route": "/panel/:orgSlug/announcements/:id",
+      "area": "ارتباطات",
+      "purpose": "نمایش جزئیات اطلاعیه",
+      "evidence": [
+        "site/assets/AnnouncementDetailPage-CnXiOh3S.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "COM-004",
+      "name": "ویرایش اطلاعیه",
+      "route": "/panel/:orgSlug/announcements/:id/edit",
+      "area": "ارتباطات",
+      "purpose": "ویرایش اطلاعیه",
+      "evidence": [
+        "site/assets/AnnouncementEditorPage-BiOGeglJ.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "FIN-001",
+      "name": "مالی و گزارش‌ها",
+      "route": "/panel/:orgSlug/finance",
+      "area": "مالی",
+      "purpose": "گزارش مالی و وضعیت پرداخت‌ها",
+      "evidence": [
+        "site/assets/FinancePage-Bu4pZQ26.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "FIN-002",
+      "name": "حساب‌های بانکی",
+      "route": "/panel/:orgSlug/settings/payment-accounts",
+      "area": "مالی",
+      "purpose": "مدیریت حساب‌های دریافت وجه",
+      "evidence": [
+        "site/assets/PaymentAccountsPage-WHpO18ql.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "POL-001",
+      "name": "قوانین باشگاه",
+      "route": "/panel/:orgSlug/rules",
+      "area": "تنظیمات",
+      "purpose": "فهرست قوانین باشگاه",
+      "evidence": [
+        "site/assets/RulesPage-ULVlZi0U.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "POL-002",
+      "name": "قانون جدید",
+      "route": "/panel/:orgSlug/rules/new",
+      "area": "تنظیمات",
+      "purpose": "تعریف قانون جدید",
+      "evidence": [
+        "site/assets/RuleEditorPage-BpEuZVAe.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "POL-003",
+      "name": "جزئیات قانون",
+      "route": "/panel/:orgSlug/rules/:ruleId",
+      "area": "تنظیمات",
+      "purpose": "نمایش جزئیات قانون",
+      "evidence": [
+        "site/assets/RuleDetailPage-RjNe9sAq.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "POL-004",
+      "name": "ویرایش قانون",
+      "route": "/panel/:orgSlug/rules/:ruleId/edit",
+      "area": "تنظیمات",
+      "purpose": "ویرایش قانون",
+      "evidence": [
+        "site/assets/RuleEditorPage-BpEuZVAe.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-002",
+      "name": "مسابقه‌های عمومی",
+      "route": "/tournaments",
+      "area": "عمومی",
+      "purpose": "فهرست مسابقات قابل مشاهده",
+      "evidence": [
+        "site/assets/Tournaments-DBXqw0_m.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-003",
+      "name": "جزئیات مسابقه عمومی",
+      "route": "/tournaments/:slug",
+      "area": "عمومی",
+      "purpose": "نمایش اطلاعات مسابقه",
+      "evidence": [
+        "site/assets/TournamentDetail-CxQJnmVs.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-004",
+      "name": "ثبت‌نام مسابقه",
+      "route": "/tournaments/:slug/register",
+      "area": "عمومی",
+      "purpose": "ورود به فرایند ثبت‌نام مسابقه",
+      "evidence": [
+        "site/assets/Register-Cr3IDQFZ.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-005",
+      "name": "رویدادها",
+      "route": "/events",
+      "area": "عمومی",
+      "purpose": "فهرست رویدادها",
+      "evidence": [
+        "site/assets/Tournaments-DBXqw0_m.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-006",
+      "name": "جزئیات رویداد",
+      "route": "/events/:slug",
+      "area": "عمومی",
+      "purpose": "جزئیات رویداد",
+      "evidence": [
+        "site/assets/TournamentDetail-CxQJnmVs.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-007",
+      "name": "ثبت‌نام رویداد",
+      "route": "/events/:slug/register",
+      "area": "عمومی",
+      "purpose": "ثبت‌نام رویداد",
+      "evidence": [
+        "site/assets/Register-Cr3IDQFZ.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-008",
+      "name": "اخبار",
+      "route": "/news",
+      "area": "عمومی",
+      "purpose": "فهرست خبرها",
+      "evidence": [
+        "site/assets/News-D9eUNWki.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-009",
+      "name": "جزئیات خبر",
+      "route": "/news/:slug",
+      "area": "عمومی",
+      "purpose": "جزئیات خبر",
+      "evidence": [
+        "site/assets/News-D9eUNWki.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-010",
+      "name": "باشگاه‌ها",
+      "route": "/clubs",
+      "area": "عمومی",
+      "purpose": "فهرست باشگاه‌ها",
+      "evidence": [
+        "site/assets/ClubsPage-CLLV_pdF.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-011",
+      "name": "صفحه باشگاه",
+      "route": "/clubs/:slug",
+      "area": "عمومی",
+      "purpose": "پروفایل عمومی باشگاه",
+      "evidence": [
+        "site/assets/ClubPage-CJv3XqhC.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-012",
+      "name": "رزرو زمین باشگاه",
+      "route": "/clubs/:slug/book",
+      "area": "عمومی",
+      "purpose": "انتخاب زمان و ثبت رزرو زمین",
+      "evidence": [
+        "site/assets/BookCourtPage--5So9a1J.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-013",
+      "name": "مربی‌ها",
+      "route": "/coaches",
+      "area": "عمومی",
+      "purpose": "فهرست مربیان",
+      "evidence": [
+        "site/assets/CoachesPage-5pPPRBJ0.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-014",
+      "name": "صفحه مربی",
+      "route": "/coaches/:slug",
+      "area": "عمومی",
+      "purpose": "پروفایل عمومی مربی",
+      "evidence": [
+        "site/assets/CoachPage-DP3aA_lh.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-015",
+      "name": "مکان‌ها",
+      "route": "/venues",
+      "area": "عمومی",
+      "purpose": "فهرست مکان‌ها",
+      "evidence": [
+        "site/assets/Venues-PYEwutAu.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-016",
+      "name": "جزئیات مکان",
+      "route": "/venues/:id",
+      "area": "عمومی",
+      "purpose": "جزئیات یک مکان",
+      "evidence": [
+        "site/assets/Venues-PYEwutAu.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-017",
+      "name": "نتایج",
+      "route": "/results",
+      "area": "عمومی",
+      "purpose": "نتایج مسابقات",
+      "evidence": [
+        "site/assets/Results-Dedcs_pH.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-018",
+      "name": "رده‌بندی",
+      "route": "/rankings",
+      "area": "عمومی",
+      "purpose": "رده‌بندی بازیکنان",
+      "evidence": [
+        "site/assets/RankingsPage-zLYiDlkw.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-019",
+      "name": "پخش زنده",
+      "route": "/live",
+      "area": "عمومی",
+      "purpose": "فهرست محتوای زنده",
+      "evidence": [
+        "site/assets/LiveNowPage-BUP9ty-V.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-020",
+      "name": "مسابقه زنده",
+      "route": "/live/tournaments/:slug",
+      "area": "عمومی",
+      "purpose": "نمای زنده مسابقه",
+      "evidence": [
+        "site/assets/LiveTournamentPage-B_Rc9PPV.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "PUB-021",
+      "name": "بازی زنده",
+      "route": "/live/matches/:id",
+      "area": "عمومی",
+      "purpose": "نمای زنده یک بازی",
+      "evidence": [
+        "site/assets/LiveMatchPage-CC_U92lB.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ME-001",
+      "name": "ناحیه کاربری",
+      "route": "/me",
+      "area": "حساب کاربر",
+      "purpose": "صفحه اصلی ناحیه کاربری",
+      "evidence": [
+        "site/assets/ProfilePage-DLjW03zw.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ME-002",
+      "name": "ثبت‌نام‌های من",
+      "route": "/me/registrations",
+      "area": "حساب کاربر",
+      "purpose": "فهرست و وضعیت ثبت‌نام‌های کاربر",
+      "evidence": [
+        "site/assets/MyRegistrations-DuKCnguS.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ME-003",
+      "name": "رزروهای من",
+      "route": "/me/bookings",
+      "area": "حساب کاربر",
+      "purpose": "رزروهای آینده و گذشته",
+      "evidence": [
+        "site/assets/MyBookingsPage-W7GnTuQW.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ME-004",
+      "name": "جزئیات رزرو کاربر",
+      "route": "/me/bookings/:id",
+      "area": "حساب کاربر",
+      "purpose": "جزئیات رزرو و امکان لغو مشروط",
+      "evidence": [
+        "site/assets/BookingPage-BiH8BwH6.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "ME-005",
+      "name": "بازی بعدی",
+      "route": "/me/next-match",
+      "area": "حساب کاربر",
+      "purpose": "اطلاعات بازی بعدی کاربر",
+      "evidence": [
+        "site/assets/NextMatchPage-AD6uYOm4.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    },
+    {
+      "id": "SYS-001",
+      "name": "صفحه پیدا نشد",
+      "route": "*",
+      "area": "سیستم",
+      "purpose": "مسیر نامعتبر یا صفحه پیدا نشده",
+      "evidence": [
+        "site/assets/NotFound-BnEoVVyd.js"
+      ],
+      "evidenceClass": "direct-code",
+      "screenshot": null,
+      "visualEvidence": "Not documented — repository contains no captured screen image.",
+      "entryConditions": "Not fully documented; route is present in the compiled router.",
+      "actions": "Not fully enumerated for this route.",
+      "nextDestinations": "Not fully verified.",
+      "states": [
+        "Initial route shell"
+      ],
+      "unknowns": [
+        "Rendered screenshot unavailable",
+        "Role/permission conditions may depend on API payload",
+        "Some state transitions are not recoverable from route declaration alone"
+      ],
+      "components": [],
+      "journeys": [],
+      "coverage": "route-confirmed"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "JRN-001",
+      "name": "ورود با شماره موبایل و OTP",
+      "objective": "احراز هویت کاربر از طریق شماره موبایل و کد یک‌بارمصرف",
+      "entry": "/login",
+      "preconditions": [
+        "دسترسی به صفحه ورود"
+      ],
+      "evidence": [
+        "site/assets/LoginPage-DniAYY59.js",
+        "_tools/server_mock_otp.py",
+        "_tools/test_mock_otp.py",
+        "README_LOCAL.md"
+      ],
+      "classification": "direct-code-and-test",
+      "steps": [
+        [
+          "کاربر شماره موبایل را وارد می‌کند",
+          "فرم شماره را می‌پذیرد؛ اعتبارسنجی دقیق سمت سرور در این فایل کامل نیست"
+        ],
+        [
+          "درخواست کد را ارسال می‌کند",
+          "در محیط اصلی درخواست OTP به API ارسال می‌شود؛ در شبیه‌ساز پاسخ محلی دارد"
+        ],
+        [
+          "کاربر کد ۵ رقمی را وارد می‌کند",
+          "کد به endpoint تأیید ارسال می‌شود"
+        ],
+        [
+          "کد بررسی می‌شود",
+          "کد نامعتبر، منقضی یا بدون چالش رد می‌شود؛ کد معتبر در Mock یک نشست می‌سازد"
+        ],
+        [
+          "ورود موفق",
+          "کاربر به مسیر مقصد یا مسیر پیش‌فرض حساب هدایت می‌شود"
+        ]
+      ],
+      "branches": [
+        "شماره خالی/نامعتبر: نمایش خطا؛ جزئیات کامل فقط در تست mock مشخص است",
+        "ارسال مجدد پیش از پایان cooldown: throttled/429 در mock",
+        "کد اشتباه: invalid_code",
+        "کد منقضی: expired",
+        "تأیید بدون درخواست قبلی: no_challenge"
+      ],
+      "recovery": [
+        "تغییر شماره",
+        "درخواست مجدد پس از cooldown",
+        "بازگشت به فرم شماره"
+      ],
+      "outcome": "ورود موفق و ایجاد نشست در مسیر mock؛ رفتار نشست واقعی باید با API زنده بررسی شود",
+      "exitPoints": [
+        "ترک صفحه قبل از تأیید",
+        "عدم دریافت/عدم ورود کد"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "تست خودکار mock، نه آزمون end-to-end محیط production. مقدار 12345 فقط برای شبیه‌ساز است و نباید به عنوان OTP واقعی نمایش داده شود."
+    },
+    {
+      "id": "JRN-002",
+      "name": "رزرو زمین از صفحه باشگاه",
+      "objective": "انتخاب زمین/زمان و ایجاد رزرو",
+      "entry": "/clubs/:slug/book",
+      "preconditions": [
+        "دسترسی به صفحه عمومی باشگاه",
+        "داده‌های ظرفیت و زمان قابل دریافت باشند"
+      ],
+      "evidence": [
+        "site/assets/BookCourtPage--5So9a1J.js",
+        "site/assets/BookingPage-BiH8BwH6.js",
+        "site/assets/BookingDetailPage-ATQc8aM-.js"
+      ],
+      "classification": "direct-code",
+      "steps": [
+        [
+          "ورود به صفحه رزرو باشگاه",
+          "باشگاه و سیاست رزرو دریافت می‌شوند"
+        ],
+        [
+          "انتخاب روز",
+          "روز از بین تاریخ‌های در دسترس انتخاب می‌شود"
+        ],
+        [
+          "انتخاب بازه زمانی",
+          "اسلات زمانی انتخاب می‌شود؛ ظرفیت/قیمت در UI نمایش داده می‌شود"
+        ],
+        [
+          "تکمیل خلاصه رزرو",
+          "روش پرداخت، هم‌بازی‌ها و توضیح اختیاری وارد می‌شوند"
+        ],
+        [
+          "ارسال رزرو",
+          "درخواست شامل court_id، start_at، duration و داده‌های اختیاری ارسال می‌شود"
+        ],
+        [
+          "پاسخ سیستم",
+          "در موفقیت به /me/bookings/:id هدایت می‌شود"
+        ]
+      ],
+      "branches": [
+        "slot_taken / slot_unavailable / not_found: انتخاب قدیمی تلقی شده و callback به‌روزرسانی اجرا می‌شود",
+        "payment_method_unavailable: روش پرداخت به کارت‌به‌کارت بازمی‌گردد",
+        "booking_limit: لینک مشاهده رزروها نمایش داده می‌شود",
+        "booking_needs_approval: در صورت وجود تلفن، مسیر تماس باشگاه پیشنهاد می‌شود"
+      ],
+      "recovery": [
+        "انتخاب مجدد اسلات پس از stale شدن",
+        "اصلاح روش پرداخت",
+        "تماس با باشگاه در حالت نیاز به تأیید"
+      ],
+      "outcome": "رزرو ایجادشده و انتقال به جزئیات رزرو؛ وضعیت پرداخت نهایی وابسته به پاسخ API",
+      "exitPoints": [
+        "ترک قبل از ارسال",
+        "عدم انتخاب مجدد اسلات پس از خطای ظرفیت"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "جزئیات زمان‌های موجود و وضعیت‌های سمت سرور به داده زنده وابسته‌اند و در مخزن ثابت نشده‌اند."
+    },
+    {
+      "id": "JRN-003",
+      "name": "ارسال رسید پرداخت رزرو",
+      "objective": "ارسال رسید برای رزرو با روش پرداخت کارت‌به‌کارت",
+      "entry": "جزئیات رزرو / صفحه پرداخت",
+      "preconditions": [
+        "رزرو با وضعیت نیازمند پرداخت",
+        "روش پرداخت کارت‌به‌کارت فعال باشد"
+      ],
+      "evidence": [
+        "site/assets/BookingPage-BiH8BwH6.js",
+        "site/assets/index-C4qwfpk_.js"
+      ],
+      "classification": "direct-code-partial",
+      "steps": [
+        [
+          "نمایش اطلاعات پرداخت",
+          "مبلغ و مشخصات حساب/روش پرداخت در رابط نمایش داده می‌شود"
+        ],
+        [
+          "انتخاب فایل رسید",
+          "تصویر یا PDF انتخاب می‌شود"
+        ],
+        [
+          "ارسال فایل و کد پیگیری اختیاری",
+          "UI وضعیت ارسال و پیام موفقیت رسید را دارد"
+        ],
+        [
+          "انتظار بررسی",
+          "وضعیت انتظار بررسی پرداخت قابل نمایش است"
+        ]
+      ],
+      "branches": [
+        "فایل بیش از ۸ مگابایت رد می‌شود",
+        "نوع فایل غیرمجاز رد می‌شود",
+        "خطای بازشدن تصویر رسید نمایش داده می‌شود"
+      ],
+      "recovery": [
+        "انتخاب فایل معتبر دیگر",
+        "ارسال مجدد پس از خطا"
+      ],
+      "outcome": "رسید ثبت‌شده برای بررسی؛ تأیید پرداخت از این شواهد اثبات نمی‌شود",
+      "exitPoints": [
+        "ترک پیش از ارسال"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "متن‌ها و محدودیت فایل از bundle قابل مشاهده‌اند؛ endpoint و پاسخ‌های کامل نیازمند بررسی شبکه/API است."
+    },
+    {
+      "id": "JRN-004",
+      "name": "ثبت درخواست باشگاه یا مربی",
+      "objective": "ثبت درخواست ایجاد باشگاه یا پروفایل مربی",
+      "entry": "/panel/apply",
+      "preconditions": [
+        "کاربر وارد شده باشد یا مسیر احراز هویت فراهم باشد"
+      ],
+      "evidence": [
+        "site/assets/ApplyPage-DghZPfgz.js",
+        "site/assets/index-C4qwfpk_.js"
+      ],
+      "classification": "direct-code",
+      "steps": [
+        [
+          "انتخاب نوع مجموعه",
+          "باشگاه یا مربی مستقل"
+        ],
+        [
+          "ورود مشخصات",
+          "نام، نشانی اختصاصی اختیاری، رشته‌ها، شهر، آدرس، تلفن و معرفی کوتاه"
+        ],
+        [
+          "ثبت موقعیت مکانی",
+          "امکان استفاده از موقعیت دستگاه در کد دیده می‌شود"
+        ],
+        [
+          "اعتبارسنجی و ارسال",
+          "حداقل یک رشته لازم؛ برخی محدودیت‌های طول/فرمت در bundle دیده می‌شود"
+        ],
+        [
+          "ثبت درخواست",
+          "در UI وضعیت انتظار تأیید فیوپرو توصیف شده است"
+        ]
+      ],
+      "branches": [
+        "نام مجموعه اختیاری/وابسته به نوع است",
+        "نام حداقل ۲ حرف در پیام اعتبارسنجی",
+        "نشانی حداکثر ۳۰۰ حرف",
+        "تلفن حداکثر ۲۰ رقم",
+        "عدم انتخاب رشته: خطا",
+        "موقعیت مکانی ناموفق: پیام خطا",
+        "درخواست قبلی در انتظار بررسی: امکان ثبت مجدد محدود می‌شود"
+      ],
+      "recovery": [
+        "اصلاح فیلدهای نامعتبر",
+        "تلاش مجدد برای مکان‌یابی یا ادامه بدون موقعیت در صورت مجاز بودن"
+      ],
+      "outcome": "ثبت درخواست و وضعیت pending approval طبق متن UI",
+      "exitPoints": [
+        "ترک فرم در مراحل میانی"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "تعداد مراحل دقیق و ترتیب نهایی بعضی فیلدها باید با اجرای مرورگر تأیید شود."
+    },
+    {
+      "id": "JRN-005",
+      "name": "پذیرش دعوت عضویت در تیم",
+      "objective": "پیوستن به سازمان با دعوت دارای token",
+      "entry": "/invite/:token",
+      "preconditions": [
+        "لینک دعوت معتبر و منقضی‌نشده"
+      ],
+      "evidence": [
+        "site/assets/InvitePage-DODHWGr5.js",
+        "site/assets/index-C4qwfpk_.js"
+      ],
+      "classification": "direct-code",
+      "steps": [
+        [
+          "بازکردن لینک دعوت",
+          "اطلاعات دعوت و سازمان دریافت می‌شود"
+        ],
+        [
+          "بررسی وضعیت دعوت",
+          "دعوت نامعتبر، منقضی یا قبلاً استفاده‌شده تشخیص داده می‌شود"
+        ],
+        [
+          "بررسی هویت",
+          "اگر کاربر وارد نشده باشد به ورود با next بازمی‌گردد"
+        ],
+        [
+          "بررسی شماره مقصد",
+          "اگر شماره فعلی با شماره دعوت متفاوت باشد پذیرش با آن شماره ممکن نیست"
+        ],
+        [
+          "پذیرش دعوت",
+          "درخواست accept invitation ارسال می‌شود"
+        ],
+        [
+          "ورود به پنل سازمان",
+          "مسیر /panel/:orgSlug باز می‌شود"
+        ]
+      ],
+      "branches": [
+        "دعوت منقضی/نامعتبر: پیام و درخواست دعوت مجدد",
+        "شماره متفاوت: ورود با شماره دیگر",
+        "عضویت قبلی: پیام already member"
+      ],
+      "recovery": [
+        "ورود با شماره درست",
+        "درخواست دعوت جدید از سازمان"
+      ],
+      "outcome": "عضویت و انتقال به پنل در صورت موفقیت",
+      "exitPoints": [
+        "رد یا ترک دعوت",
+        "عدم دسترسی به شماره دعوت"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "جزئیات role و permissions از payload سازمان می‌آید و در سورس ثابت نیست."
+    },
+    {
+      "id": "JRN-006",
+      "name": "لغو رزرو توسط کاربر",
+      "objective": "لغو رزرو در صورت مجاز بودن طبق سیاست لغو",
+      "entry": "/me/bookings/:id",
+      "preconditions": [
+        "کاربر به رزرو دسترسی داشته باشد"
+      ],
+      "evidence": [
+        "site/assets/BookingPage-BiH8BwH6.js"
+      ],
+      "classification": "direct-code",
+      "steps": [
+        [
+          "بازکردن جزئیات رزرو",
+          "سیاست لغو، مبلغ بازپرداخت و مهلت احتمالی دریافت می‌شود"
+        ],
+        [
+          "درخواست لغو",
+          "دیالوگ لغو باز می‌شود"
+        ],
+        [
+          "بررسی امکان لغو",
+          "اگر can_cancel false باشد امکان لغو نشان داده نمی‌شود"
+        ],
+        [
+          "ثبت دلیل اختیاری/متنی",
+          "دلیل با حداکثر ۳۰۰ حرف ارسال می‌شود"
+        ],
+        [
+          "ارسال لغو",
+          "در حال ارسال و خطا/موفقیت مدیریت می‌شود"
+        ]
+      ],
+      "branches": [
+        "can_cancel=false: نمایش cannot cancel",
+        "receipt_pending: هشدار رسید در انتظار",
+        "خطای API: نمایش خطا و امکان تلاش مجدد در حد رفتار کد"
+      ],
+      "recovery": [
+        "بستن دیالوگ و نگه‌داشتن رزرو",
+        "تلاش مجدد در صورت خطای موقت"
+      ],
+      "outcome": "درخواست لغو؛ نتیجه و مبلغ بازپرداخت نهایی تابع سیاست و API",
+      "exitPoints": [
+        "انصراف در دیالوگ"
+      ],
+      "evidenceClass": "direct-evidence",
+      "notes": "مقادیر refund و cutoff از API می‌آیند؛ مقادیر واقعی در مخزن موجود نیست."
+    }
+  ],
+  "issues": [
+    {
+      "id": "UX-001",
+      "title": "مرزبندی تجربه عمومی و پنل سازمانی",
+      "category": "ناوبری و معماری اطلاعات",
+      "problem": "مسیرهای عمومی و پنل در router یکجا تعریف شده‌اند و چندین مرز احراز هویت/سازمان وجود دارد.",
+      "evidence": "تحلیل معماری؛ route map در bundle",
+      "userImpact": "افزایش احتمال گم‌شدن زمینه هنگام جابه‌جایی بین تجربه عمومی، حساب شخصی و پنل",
+      "businessImpact": "نامشخص",
+      "proposal": "تفکیک navigation map و نشانگر context در breadcrumb",
+      "validation": "تست درخت‌یابی و سناریوهای جابه‌جایی",
+      "classification": "Hypothesis",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    },
+    {
+      "id": "UX-002",
+      "title": "شفافیت خطاهای رزرو و بازیابی اسلات",
+      "category": "بازخورد و وضعیت سیستم",
+      "problem": "کد رفتارهای stale slot و payment_method_unavailable را مدیریت می‌کند؛ کیفیت پیام و وضوح علت از کد به تنهایی قابل ارزیابی نیست.",
+      "evidence": "کد مسیر رزرو؛ پیام‌های خطای API نامعلوم",
+      "userImpact": "کاربر ممکن است نداند چرا اسلات انتخابی از دسترس خارج شده است",
+      "businessImpact": "نامشخص",
+      "proposal": "ارائه علت کوتاه و اقدام بازیابی مشخص در همان context",
+      "validation": "آزمون سناریوهای slot_taken و unavailable",
+      "classification": "Hypothesis",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    },
+    {
+      "id": "UX-003",
+      "title": "بازخورد مرحله‌ای در ثبت درخواست مجموعه",
+      "category": "فرم‌ها و اعتبارسنجی",
+      "problem": "فرم Apply شامل فیلدهای متعدد، رشته‌ها، شهر و موقعیت مکانی است؛ ترتیب و پیشرفت واقعی باید در مرورگر ارزیابی شود.",
+      "evidence": "ApplyPage bundle",
+      "userImpact": "احتمال بار شناختی در فرم طولانی؛ هنوز اندازه‌گیری نشده",
+      "businessImpact": "نامشخص",
+      "proposal": "نمایش گروه‌بندی و پیشرفت مرحله‌ای در صورت تأیید طول فرم",
+      "validation": "تست کاربردپذیری و نرخ تکمیل task در آزمون",
+      "classification": "Hypothesis",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    },
+    {
+      "id": "UX-004",
+      "title": "قابل‌فهم بودن وضعیت پرداخت و رسید",
+      "category": "محتوا و microcopy",
+      "problem": "UI وضعیت‌هایی مانند receipt submitted و pending review را نمایش می‌دهد؛ فهم کاربران واقعی سنجیده نشده است.",
+      "evidence": "Bundle عمومی و BookingPage",
+      "userImpact": "ابهام احتمالی بین ارسال رسید و تأیید پرداخت",
+      "businessImpact": "نامشخص",
+      "proposal": "تفکیک واضح «رسید دریافت شد» از «پرداخت تأیید شد»",
+      "validation": "تست درک وضعیت با کاربران",
+      "classification": "Hypothesis",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    },
+    {
+      "id": "UX-005",
+      "title": "تطبیق دعوت با شماره موبایل",
+      "category": "جریان احراز هویت",
+      "problem": "دعوت به شماره مشخص متصل است و کد UI مسیر ورود با شماره دیگر را ارائه می‌کند.",
+      "evidence": "InvitePage bundle",
+      "userImpact": "ریسک توقف کاربر در صورت ورود با شماره متفاوت",
+      "businessImpact": "نامشخص",
+      "proposal": "نمایش شماره مقصد و راهنمای تغییر حساب پیش از شروع ورود",
+      "validation": "تست سناریوی دعوت با حساب اشتباه",
+      "classification": "Analytical interpretation",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    },
+    {
+      "id": "UX-006",
+      "title": "دسترسی‌پذیری تعاملات تقویم و اسلات",
+      "category": "دسترسی‌پذیری",
+      "problem": "در کد رزرو نقش‌های radio برای تاریخ/روش پرداخت دیده می‌شود؛ بررسی کامل keyboard و screen reader انجام نشده است.",
+      "evidence": "BookCourtPage bundle",
+      "userImpact": "دسترسی‌پذیری کامل اثبات نشده",
+      "businessImpact": "نامشخص",
+      "proposal": "ممیزی keyboard، focus، name/role/value و اعلان خطا",
+      "validation": "تست دستی با صفحه‌خوان و keyboard",
+      "classification": "Requires investigation",
+      "severity": "Not assessed",
+      "frequency": "Not measured",
+      "rootCause": "Hypothesis only",
+      "priorityScore": null,
+      "status": "Open",
+      "sourceRefs": []
+    }
+  ],
+  "sources": [
+    {
+      "path": ".gitignore",
+      "type": "gitignore",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/.gitignore",
+      "group": "root-or-shell",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "README_LOCAL.md",
+      "type": "md",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/README_LOCAL.md",
+      "group": "root-or-shell",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "_tools/dump2.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/dump2.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "_tools/dump_api.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/dump_api.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "_tools/explore.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/explore.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "_tools/find_all.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/find_all.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "_tools/grab.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/grab.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "_tools/mirror.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/mirror.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "_tools/server.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/server.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "_tools/server_mock_otp.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/server_mock_otp.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "_tools/test_flow.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/test_flow.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "_tools/test_mock_otp.py",
+      "type": "py",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/_tools/test_mock_otp.py",
+      "group": "extraction-and-simulator-tool",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/AnnouncementBadges-DEtvjTEO.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AnnouncementBadges-DEtvjTEO.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AnnouncementDetailPage-CnXiOh3S.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AnnouncementDetailPage-CnXiOh3S.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AnnouncementEditorPage-BiOGeglJ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AnnouncementEditorPage-BiOGeglJ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AnnouncementsPage-Bi9K0lnI.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AnnouncementsPage-Bi9K0lnI.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ApplyPage-DghZPfgz.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ApplyPage-DghZPfgz.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/AthleteDetailPage-Dy_mFWqw.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AthleteDetailPage-Dy_mFWqw.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AthleteFields-pvAH8CxO.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AthleteFields-pvAH8CxO.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AthletePicker-DTB9Xq4S.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AthletePicker-DTB9Xq4S.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AthletesPage-Bjp3rR7J.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AthletesPage-Bjp3rR7J.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/AuditPage-D8wPulgY.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/AuditPage-D8wPulgY.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/BlocksPage-Cwo9iCWl.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BlocksPage-Cwo9iCWl.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/BookCourtPage--5So9a1J.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BookCourtPage--5So9a1J.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/BookingDetailPage-ATQc8aM-.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BookingDetailPage-ATQc8aM-.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/BookingPage-BiH8BwH6.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BookingPage-BiH8BwH6.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/BookingsPage-C1o3wpnu.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BookingsPage-C1o3wpnu.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/BulkPage-Dtofz3o_.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/BulkPage-Dtofz3o_.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Calendar-C_mHUR-Q.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Calendar-C_mHUR-Q.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CalendarPage-5scvEE1b.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CalendarPage-5scvEE1b.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ChoiceRow-P4KTMfWl.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ChoiceRow-P4KTMfWl.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CityComboField-BZkV275d.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CityComboField-BZkV275d.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ClassDetailPage-C_hUY_Y9.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ClassDetailPage-C_hUY_Y9.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ClassFormDialog-tFtWB-6Y.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ClassFormDialog-tFtWB-6Y.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ClassesPage-C1-RZgJG.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ClassesPage-C1-RZgJG.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ClubPage-CJv3XqhC.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ClubPage-CJv3XqhC.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ClubsPage-CLLV_pdF.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ClubsPage-CLLV_pdF.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CoachEditPage-kHJFckq0.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CoachEditPage-kHJFckq0.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CoachGrid-IQMwd45-.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CoachGrid-IQMwd45-.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CoachPage-DP3aA_lh.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CoachPage-DP3aA_lh.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CoachesPage-5pPPRBJ0.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CoachesPage-5pPPRBJ0.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CoachesPage-PYYLldZj.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CoachesPage-PYYLldZj.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CourtsPage-B_NW3uv1.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CourtsPage-B_NW3uv1.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/CustomerFields-C-m4A5Hr.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/CustomerFields-C-m4A5Hr.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/DetailSection-BXFr0F1Z.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/DetailSection-BXFr0F1Z.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/FinancePage-Bu4pZQ26.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/FinancePage-Bu4pZQ26.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/HeroScene-C2OSh4z7.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/HeroScene-C2OSh4z7.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/HoursPage-D6XlRmq7.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/HoursPage-D6XlRmq7.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/InvitePage-DODHWGr5.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/InvitePage-DODHWGr5.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/JalaliDateField-DlmNg7vJ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/JalaliDateField-DlmNg7vJ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LessonsNav-DI2qMkLM.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LessonsNav-DI2qMkLM.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LessonsPage-CJ04OLv7.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LessonsPage-CJ04OLv7.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LiveMatchPage-CC_U92lB.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LiveMatchPage-CC_U92lB.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LiveNowPage-BUP9ty-V.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LiveNowPage-BUP9ty-V.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LiveTournamentPage-B_Rc9PPV.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LiveTournamentPage-B_Rc9PPV.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/LoginPage-DniAYY59.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/LoginPage-DniAYY59.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/MatchList-DwugyzH_.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MatchList-DwugyzH_.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/MatchesPage-Uuy5Ug3b.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MatchesPage-Uuy5Ug3b.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/MemberSelect-CaShWWC5.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MemberSelect-CaShWWC5.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/MembersPage-BEYmHFJK.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MembersPage-BEYmHFJK.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/MyBookingsPage-W7GnTuQW.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MyBookingsPage-W7GnTuQW.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/MyRegistrations-DuKCnguS.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/MyRegistrations-DuKCnguS.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/News-D9eUNWki.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/News-D9eUNWki.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/NextMatchPage-AD6uYOm4.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/NextMatchPage-AD6uYOm4.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/NotFound-BnEoVVyd.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/NotFound-BnEoVVyd.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/NotificationsPage-CiLDWXNH.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/NotificationsPage-CiLDWXNH.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/OrgSwitcherPage-4f16uEtQ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/OrgSwitcherPage-4f16uEtQ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/OrganizerRow-B43RO4Rl.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/OrganizerRow-B43RO4Rl.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/PackagesPage-Cy5WrrO-.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PackagesPage-Cy5WrrO-.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Pager-DmaLpkYT.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Pager-DmaLpkYT.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Pager-z-FgLqxg.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Pager-z-FgLqxg.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/PanelHomePage-Cdqufm5U.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PanelHomePage-Cdqufm5U.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/PanelLayout-D5LpTLJT.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PanelLayout-D5LpTLJT.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/PanelSectionPage-tmWY7-y3.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PanelSectionPage-tmWY7-y3.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/PaymentAccountsPage-WHpO18ql.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PaymentAccountsPage-WHpO18ql.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/PipelinePage-BbOEEQ0X.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PipelinePage-BbOEEQ0X.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/PricingPage-v_H8R2ph.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/PricingPage-v_H8R2ph.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ProfilePage-DLjW03zw.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ProfilePage-DLjW03zw.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RankingsPage-zLYiDlkw.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RankingsPage-zLYiDlkw.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RecurringPage-BLC-HCi0.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RecurringPage-BLC-HCi0.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Register-Cr3IDQFZ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Register-Cr3IDQFZ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Results-Dedcs_pH.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Results-Dedcs_pH.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RuleBadges-BTgPKmBe.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RuleBadges-BTgPKmBe.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RuleDetailPage-RjNe9sAq.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RuleDetailPage-RjNe9sAq.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RuleEditorPage-BpEuZVAe.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RuleEditorPage-BpEuZVAe.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/RulesPage-ULVlZi0U.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/RulesPage-ULVlZi0U.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/ScorePadPage-DHQYPbFm.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/ScorePadPage-DHQYPbFm.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/SettingsPage-Cm1_Xsmp.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/SettingsPage-Cm1_Xsmp.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/SmsQuotaMeter-DAvP8srg.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/SmsQuotaMeter-DAvP8srg.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/StatusBadge-BogXTTRP.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/StatusBadge-BogXTTRP.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/StatusBadge-CSa4S9uO.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/StatusBadge-CSa4S9uO.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/StatusBadge-CeLpzkW0.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/StatusBadge-CeLpzkW0.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/StepUpDialog-Drs6zzgf.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/StepUpDialog-Drs6zzgf.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/TasksPage-BSBEpTCy.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TasksPage-BSBEpTCy.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/TournamentDetail-CxQJnmVs.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TournamentDetail-CxQJnmVs.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/TournamentDetailPage-DUlzUZzU.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TournamentDetailPage-DUlzUZzU.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/TournamentFormPage-Dh3zKt30.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TournamentFormPage-Dh3zKt30.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Tournaments-DBXqw0_m.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Tournaments-DBXqw0_m.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/TournamentsPage-lvYBXsVe.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/TournamentsPage-lvYBXsVe.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/Venues-PYEwutAu.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/Venues-PYEwutAu.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/VerificationBadge-DNqbV5BG.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/VerificationBadge-DNqbV5BG.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/booking.schema-DbLZ7eBE.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/booking.schema-DbLZ7eBE.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/components-BqDvVA0w.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/components-BqDvVA0w.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/components-E6eP6Hjz.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/components-E6eP6Hjz.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/constants-BvL5fS8-.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/constants-BvL5fS8-.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/constants-CdB5JK59.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/constants-CdB5JK59.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-B3WrnFzM.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-B3WrnFzM.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-B64mvi1b.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-B64mvi1b.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BAcqcJ8q.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BAcqcJ8q.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BGAviPsK.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BGAviPsK.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BO9AcRZG.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BO9AcRZG.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BaWATZfu.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BaWATZfu.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BeWg2zZD.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BeWg2zZD.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-BlOXAH18.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-BlOXAH18.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-C4qwfpk_.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-C4qwfpk_.js",
+      "group": "compiled-asset",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/assets/index-CDOkg0Xr.css",
+      "type": "css",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CDOkg0Xr.css",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CG64wRaP.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CG64wRaP.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CIvXiUXO.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CIvXiUXO.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CJ3IMZJS.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CJ3IMZJS.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CPIWAX2Y.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CPIWAX2Y.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CRCQGdW8.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CRCQGdW8.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CUjO6E22.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CUjO6E22.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CpJTJLH6.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CpJTJLH6.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CpL-uAry.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CpL-uAry.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-CziBpsLy.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-CziBpsLy.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-D72o0jK_.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-D72o0jK_.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-DFnT9Bnl.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-DFnT9Bnl.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-DTPNmLI8.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-DTPNmLI8.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-DtXuIVlZ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-DtXuIVlZ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-HdF8sS9t.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-HdF8sS9t.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-I3jtKpTW.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-I3jtKpTW.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-Uiei_BGa.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-Uiei_BGa.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-vdpmJUJm.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-vdpmJUJm.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index-yS_ls70d.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index-yS_ls70d.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/index.esm-3UHnobYm.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/index.esm-3UHnobYm.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/jalaliCalendar-B6RENTLt.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/jalaliCalendar-B6RENTLt.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/org-RmFmGKLl.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/org-RmFmGKLl.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/orgKey-MbXgBwE_.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/orgKey-MbXgBwE_.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/query-DdCiAOsV.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/query-DdCiAOsV.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-BMhGks-p.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-BMhGks-p.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-BUMxicXV.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-BUMxicXV.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-Bg_z7JiI.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-Bg_z7JiI.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-C4P8ZpVT.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-C4P8ZpVT.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-CndShXdK.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-CndShXdK.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-Cyn23jyg.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-Cyn23jyg.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-DZZOYSgU.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-DZZOYSgU.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/queryKeys-NC-2inUX.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/queryKeys-NC-2inUX.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/react-BBQIA8zw.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/react-BBQIA8zw.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/router-BAzv1msc.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/router-BAzv1msc.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/schemas-Ztin0MO3.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/schemas-Ztin0MO3.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/three-pufe-9a2.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/three-pufe-9a2.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useAnnouncements-BqZd5glI.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useAnnouncements-BqZd5glI.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useCityOptions-DRUNvK54.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useCityOptions-DRUNvK54.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useClubs-BPFne5gA.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useClubs-BPFne5gA.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useCoaches-B0ZFN2RZ.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useCoaches-B0ZFN2RZ.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useCoaches-iax7D0nX.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useCoaches-iax7D0nX.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useCountdown-Bo38dRck.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useCountdown-Bo38dRck.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useDebouncedValue-BLAC0ITE.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useDebouncedValue-BLAC0ITE.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useDirectoryFilters-CsBfhkQT.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useDirectoryFilters-CsBfhkQT.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useFormError-CPuwwYNt.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useFormError-CPuwwYNt.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useGeolocation-D-SXxEee.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useGeolocation-D-SXxEee.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useLastOrg-DNmOdb5o.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useLastOrg-DNmOdb5o.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useLive-H_YGZz6f.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useLive-H_YGZz6f.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useLookups-MUrnsSYa.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useLookups-MUrnsSYa.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useMembers-Cb_C3lPs.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useMembers-Cb_C3lPs.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useOrgSettings-C6s6LynO.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useOrgSettings-C6s6LynO.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useRules-Csq8lHox.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useRules-Csq8lHox.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useTemplates-JGKUfgET.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useTemplates-JGKUfgET.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useTodayMatches-B2l4n2oa.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useTodayMatches-B2l4n2oa.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/useTournaments-BsmHifFh.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/useTournaments-BsmHifFh.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/validation-abU5S62E.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/validation-abU5S62E.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/vazirmatn-arabic-wght-normal-Cafbb7Zc.woff2",
+      "type": "woff2",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/vazirmatn-arabic-wght-normal-Cafbb7Zc.woff2",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/vazirmatn-latin-ext-wght-normal-tDTa1Fj6.woff2",
+      "type": "woff2",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/vazirmatn-latin-ext-wght-normal-tDTa1Fj6.woff2",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/vazirmatn-latin-wght-normal-BFexNX-K.woff2",
+      "type": "woff2",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/vazirmatn-latin-wght-normal-BFexNX-K.woff2",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/vendor-DUc6BGQj.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/vendor-DUc6BGQj.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/vendor-QCdXn-f9.css",
+      "type": "css",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/vendor-QCdXn-f9.css",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/assets/workbox-window.prod.es5-BBnX5xw4.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/assets/workbox-window.prod.es5-BBnX5xw4.js",
+      "group": "compiled-asset",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/favicon.svg",
+      "type": "svg",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/favicon.svg",
+      "group": "root-or-shell",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/index.html",
+      "type": "html",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/index.html",
+      "group": "root-or-shell",
+      "reviewStatus": "content-inspected"
+    },
+    {
+      "path": "site/manifest.webmanifest",
+      "type": "webmanifest",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/manifest.webmanifest",
+      "group": "root-or-shell",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/sw.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/sw.js",
+      "group": "root-or-shell",
+      "reviewStatus": "indexed-inventory-only"
+    },
+    {
+      "path": "site/workbox-e1e9b2be.js",
+      "type": "js",
+      "githubUrl": "https://github.com/PMwithAlix/fiopro/blob/main/site/workbox-e1e9b2be.js",
+      "group": "root-or-shell",
+      "reviewStatus": "indexed-inventory-only"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "IMP-01",
+      "title": "مرزبندی تجربه عمومی و پنل سازمانی",
+      "problem": "مسیرهای عمومی و پنل در router یکجا تعریف شده‌اند و چندین مرز احراز هویت/سازمان وجود دارد.",
+      "solution": "تفکیک navigation map و نشانگر context در breadcrumb",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "تست درخت‌یابی و سناریوهای جابه‌جایی",
+      "status": "Proposed"
+    },
+    {
+      "id": "IMP-02",
+      "title": "شفافیت خطاهای رزرو و بازیابی اسلات",
+      "problem": "کد رفتارهای stale slot و payment_method_unavailable را مدیریت می‌کند؛ کیفیت پیام و وضوح علت از کد به تنهایی قابل ارزیابی نیست.",
+      "solution": "ارائه علت کوتاه و اقدام بازیابی مشخص در همان context",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "آزمون سناریوهای slot_taken و unavailable",
+      "status": "Proposed"
+    },
+    {
+      "id": "IMP-03",
+      "title": "بازخورد مرحله‌ای در ثبت درخواست مجموعه",
+      "problem": "فرم Apply شامل فیلدهای متعدد، رشته‌ها، شهر و موقعیت مکانی است؛ ترتیب و پیشرفت واقعی باید در مرورگر ارزیابی شود.",
+      "solution": "نمایش گروه‌بندی و پیشرفت مرحله‌ای در صورت تأیید طول فرم",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "تست کاربردپذیری و نرخ تکمیل task در آزمون",
+      "status": "Proposed"
+    },
+    {
+      "id": "IMP-04",
+      "title": "قابل‌فهم بودن وضعیت پرداخت و رسید",
+      "problem": "UI وضعیت‌هایی مانند receipt submitted و pending review را نمایش می‌دهد؛ فهم کاربران واقعی سنجیده نشده است.",
+      "solution": "تفکیک واضح «رسید دریافت شد» از «پرداخت تأیید شد»",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "تست درک وضعیت با کاربران",
+      "status": "Proposed"
+    },
+    {
+      "id": "IMP-05",
+      "title": "تطبیق دعوت با شماره موبایل",
+      "problem": "دعوت به شماره مشخص متصل است و کد UI مسیر ورود با شماره دیگر را ارائه می‌کند.",
+      "solution": "نمایش شماره مقصد و راهنمای تغییر حساب پیش از شروع ورود",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "تست سناریوی دعوت با حساب اشتباه",
+      "status": "Proposed"
+    },
+    {
+      "id": "IMP-06",
+      "title": "دسترسی‌پذیری تعاملات تقویم و اسلات",
+      "problem": "در کد رزرو نقش‌های radio برای تاریخ/روش پرداخت دیده می‌شود؛ بررسی کامل keyboard و screen reader انجام نشده است.",
+      "solution": "ممیزی keyboard، focus، name/role/value و اعلان خطا",
+      "expectedOutcome": "To be validated",
+      "affectedPages": [],
+      "affectedJourneys": [],
+      "priority": "Unscored",
+      "impact": null,
+      "confidence": null,
+      "effort": null,
+      "dependencies": [
+        "Evidence review",
+        "Team validation"
+      ],
+      "validation": "تست دستی با صفحه‌خوان و keyboard",
+      "status": "Proposed"
+    }
+  ],
+  "workshop": {
+    "decisions": [],
+    "questions": [
+      {
+        "id": "Q-001",
+        "title": "آیا نسخه فعلی سایت در مرورگر با bundle مخزن هم‌نسخه است؟",
+        "status": "Open",
+        "rationale": "باید قبل از تأیید جزئیات بصری و جریان‌ها نسخه live با snapshot تطبیق داده شود."
+      },
+      {
+        "id": "Q-002",
+        "title": "کدام نقش‌ها و سطوح دسترسی برای هر مسیر پنل فعال‌اند؟",
+        "status": "Open",
+        "rationale": "کنترل دسترسی از permission payload سازمان می‌آید."
+      },
+      {
+        "id": "Q-003",
+        "title": "کدام تصاویر یا ویدئوهای واقعی از صفحات در دسترس تیم است؟",
+        "status": "Open",
+        "rationale": "در snapshot فعلی تصویر صفحه وجود ندارد."
+      }
+    ],
+    "actions": []
+  },
+  "counts": {
+    "treeEntries": 185,
+    "files": 182,
+    "directories": 3,
+    "routeRecords": 72,
+    "journeys": 6,
+    "issues": 6
+  }
+}

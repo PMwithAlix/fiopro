@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="theme-dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10151d"><meta name="description" content="اطلس تعاملی تجربه محصول Fiopro؛ مستندات مسیرها، صفحات، شواهد و فرصت‌های بهبود">
+<title>Fiopro · Product Experience Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/atlas.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="brand-mark">F</div><div><strong>Fiopro</strong><span>PRODUCT EXPERIENCE ATLAS</span></div></div>
+ <div class="repo-chip"><span class="dot"></span><span>Research snapshot · main</span></div>
+ <nav id="primary-nav" aria-label="ناوبری اصلی">
+  <div class="nav-label">شناخت محصول</div>
+  <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span> نمای اجرایی</button>
+  <button class="nav-item" data-view="structure"><span class="nav-icon">⌘</span> ساختار محصول</button>
+  <button class="nav-item" data-view="journeys"><span class="nav-icon">⑂</span> سفرهای کاربر</button>
+  <button class="nav-item" data-view="screens"><span class="nav-icon">▤</span> فهرست صفحات</button>
+  <button class="nav-item" data-view="states"><span class="nav-icon">◉</span> وضعیت‌های رابط</button>
+  <div class="nav-label">تحلیل و اقدام</div>
+  <button class="nav-item" data-view="audit"><span class="nav-icon">⌕</span> ممیزی تجربه</button>
+  <button class="nav-item" data-view="backlog"><span class="nav-icon">☷</span> بک‌لاگ بهبود</button>
+  <button class="nav-item" data-view="workshop"><span class="nav-icon">✳</span> کارگاه و تصمیم‌ها</button>
+  <div class="nav-label">منابع</div>
+  <button class="nav-item" data-view="sources"><span class="nav-icon">⧉</span> شواهد و منابع</button>
+ </nav>
+ <div class="sidebar-foot"><div class="evidence-legend"><span class="legend-dot direct"></span> شواهد مستقیم <span class="legend-dot inferred"></span> تحلیل / فرضیه</div><div class="sidebar-version">Atlas v1 · evidence-first</div></div>
+</aside>
+<main class="main-area">
+ <header class="topbar"><button class="icon-btn mobile-menu" id="menu-toggle" aria-label="باز کردن منو">☰</button><div class="breadcrumbs" id="breadcrumbs">Fiopro <span>/</span> نمای اجرایی</div><div class="top-actions"><label class="global-search"><span>⌕</span><input id="global-search" type="search" placeholder="جست‌وجو در صفحات، مسیرها و شواهد…" aria-label="جست‌وجوی سراسری"><kbd>⌘ K</kbd></label><button class="icon-btn" id="theme-toggle" aria-label="تغییر پوسته">◐</button><a class="source-link" href="https://github.com/PMwithAlix/fiopro" target="_blank" rel="noreferrer">مخزن اصلی ↗</a></div></header>
+ <div class="content" id="app-content" tabindex="-1"><div class="loading">در حال بارگذاری اطلس…</div></div>
+ <footer class="app-footer"><span>Fiopro Product Experience Atlas</span><span>Evidence before interpretation · <a href="https://github.com/PMwithAlix/fiopro/tree/main" target="_blank" rel="noreferrer">مشاهده مخزن ↗</a></span></footer>
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./assets/js/atlas.js" defer></script>
+</body></html>
