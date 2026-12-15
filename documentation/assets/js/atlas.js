@@ -36,9 +36,14 @@ $('#export-workshop')?.addEventListener('click',()=>{const data=localStorage.get
 function globalSearch(q){searchTerm=q;if(!q){setView('overview');return}const found=D.pages.filter(p=>[p.id,p.name,p.route,p.area,p.purpose].join(' ').toLowerCase().includes(q.toLowerCase()));const js=D.journeys.filter(j=>[j.id,j.name,j.objective].join(' ').toLowerCase().includes(q.toLowerCase()));$('#app-content').innerHTML=pageHead('نتایج جست‌وجو','نتایج در صفحات و سفرهای ثبت‌شده.','GLOBAL SEARCH')+`<div class="grid two-col"><section class="panel"><h2 class="section-title">صفحات · ${fmt(found.length)}</h2><div class="list">${found.map(p=>`<div class="list-row"><button class="table-action" data-page="${p.id}">${esc(p.name)}</button><code class="route">${esc(p.route)}</code></div>`).join('')||'<p class="muted small">نتیجه‌ای پیدا نشد.</p>'}</div></section><section class="panel"><h2 class="section-title">سفرها · ${fmt(js.length)}</h2><div class="list">${js.map(j=>`<div class="list-row"><button class="table-action" data-journey="${j.id}">${esc(j.name)}</button></div>`).join('')||'<p class="muted small">نتیجه‌ای پیدا نشد.</p>'}</div></section></div>`;bindView()}
 $('#primary-nav').addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b)setView(b.dataset.view)});
 $('#theme-toggle').onclick=()=>{const light=!document.documentElement.classList.contains('theme-light');document.documentElement.classList.toggle('theme-light',light);document.documentElement.classList.toggle('theme-dark',!light);localStorage.setItem('fiopro-atlas-theme',light?'light':'dark')};
-$('#menu-toggle').onclick=()=>$('#sidebar').classList.toggle('open');
+const sidebar=$('#sidebar'),menuToggle=$('#menu-toggle');
+const setMenuOpen=open=>{sidebar.classList.toggle('open',open);document.body.classList.toggle('nav-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'بستن منو':'باز کردن منو')};
+menuToggle.setAttribute('aria-controls','sidebar');menuToggle.setAttribute('aria-expanded','false');
+menuToggle.onclick=()=>setMenuOpen(!sidebar.classList.contains('open'));
+document.addEventListener('click',e=>{if(sidebar.classList.contains('open')&&!sidebar.contains(e.target)&&!menuToggle.contains(e.target))setMenuOpen(false)});
+
 $('#global-search').addEventListener('input',e=>globalSearch(e.target.value));
-document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#global-search').focus()}if(e.key==='Escape'){$('#global-search').value='';searchTerm='';setView('overview')}});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#global-search').focus()}if(e.key==='Escape'){if(sidebar.classList.contains('open'))setMenuOpen(false);if(document.activeElement===$('#global-search')){$('#global-search').value='';searchTerm='';globalSearch('')}}});
 const theme=localStorage.getItem('fiopro-atlas-theme');if(theme==='light'){$('#theme-toggle').click()}
 fetch(DATA_URL).then(r=>{if(!r.ok)throw new Error('data unavailable');return r.json()}).then(d=>{D=d;render()}).catch(e=>{$('#app-content').innerHTML='<div class="callout">بارگذاری داده‌ها ناموفق بود. مطمئن شوید اطلس از طریق یک وب‌سرور محلی اجرا می‌شود و فایل data/atlas.json در دسترس است.</div>';console.error(e)});
 })();
